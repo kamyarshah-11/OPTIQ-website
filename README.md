@@ -1,15 +1,23 @@
 # OPTIQ
 
-A responsive Persian-language homepage built with static HTML, CSS and JavaScript. Open index.html directly in a browser. No installation or build step is required.
+A responsive Persian-language homepage built with static HTML, CSS and JavaScript.
 
-## Editing
+## Run locally
 
-The page is generated from prompt.txt using build.py. After changing the specification or generator, run
+Open index.html in a browser. No installation or build step is required.
 
-    python build.py
+## GitHub Pages
 
-The generated index.html is committed for direct use. Styles and interactions live in styles.css and app.js. Vazirmatn is bundled locally under the SIL Open Font License, included in Vazirmatn-OFL.txt.
+In the repository settings, open Pages and select Deploy from a branch. Choose main and /(root), then save.
+
+## Files
+
+- index.html contains the page content.
+- styles.css contains the responsive styles.
+- app.js contains the interactions.
+- Vazirmatn.woff2 is the local Persian font. Its license is in Vazirmatn-OFL.txt.
+- prompt.txt contains the original design specification.
 
 ## Meeting requests
 
-The meeting dialog prepares an email draft in the visitor's email application. No recipient is configured because no contact address was provided. The visitor selects a recipient before sending. Configure a real recipient or connect a submission service when contact details are available.
+The meeting dialog prepares an email draft in the visitor's email application. No recipient is configured because no contact address was provided. The visitor selects a recipient before sending.
