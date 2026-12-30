@@ -1,0 +1,2161 @@
+Alireza Amini, [30.12.2026 15:30]
+OPTIQ WEBSITE — HERO SECTION DEVELOPMENT
+
+1. ROLE
+
+Act as a senior UI/UX designer and frontend developer specializing in premium enterprise SaaS platforms, industrial intelligence, and AI-powered technology products.
+
+Your task is to design and implement the first section of the OPTIQ website homepage (Hero Section).
+
+The result must look like a sophisticated international technology startup, not a traditional corporate or industrial website.
+
+2. PROJECT IDENTITY
+
+Brand Name: OPTIQ
+
+Category: Industrial Intelligence
+
+Product Description:
+AI-Powered Industrial Operations Intelligence Platform.
+
+Target Audience:
+
+• Factory owners
+• CEOs
+• Operations managers
+• Industrial managers
+• Manufacturing companies
+• Enterprise decision-makers
+
+Core Value Proposition:
+
+OPTIQ helps organizations manage operational complexity through artificial intelligence, data analytics, and optimization algorithms.
+
+The platform helps businesses manage resources more intelligently, make better decisions, and improve their ability to respond to operational disruptions.
+
+3. OFFICIAL BRAND COLOR PALETTE
+
+IMPORTANT:
+
+Use ONLY the following official OPTIQ brand colors.
+
+These colors are the foundation of the entire website’s visual identity.
+
+Primary Dark Navy:
+#081F2C
+
+Deep Petrol Blue:
+#115269
+
+Teal:
+#2A8796
+
+Orange Accent:
+#F77127
+
+Warm Cream:
+#F8F0DB
+
+Color Usage
+
+• #081F2C: Main background and dark surfaces.
+• #115269: Secondary backgrounds, gradients, and visual depth.
+• #2A8796: Primary brand accent, interactive elements, and technology-inspired details.
+• #F77127: Important highlights, CTA accents, and selected visual elements.
+• #F8F0DB: Main typography, bright surfaces, and contrast elements.
+
+Background Design
+
+Create a sophisticated atmospheric background inspired by the uploaded OPTIQ color palette reference.
+
+Use smooth gradients combining:
+
+• Deep navy
+• Petrol blue
+• Teal
+
+Introduce subtle orange ambient lighting in selected areas.
+
+The gradient should feel organic, elegant, and premium.
+
+Avoid excessive glow effects and oversaturated colors.
+
+Do not introduce purple, electric blue, or unrelated colors.
+
+4. HERO SECTION CONTENT
+
+All Persian content must be displayed correctly in RTL direction.
+
+English brand elements must maintain LTR direction.
+
+Top Label
+
+INDUSTRIAL INTELLIGENCE
+
+Main Headline
+
+هوشمندی در مدیریت پیچیدگی‌های عملیاتی
+
+Brand Name
+
+OPTIQ
+
+Product Description
+
+پلتفرم هوشمند مدیریت و بهینه‌سازی عملیات صنعتی
+
+Main Paragraph
+
+ما به سازمان‌ها کمک می‌کنیم با استفاده از هوش مصنوعی، تحلیل داده‌ها و الگوریتم‌های بهینه‌سازی، منابع خود را هوشمندانه‌تر مدیریت کنند، تصمیم‌های دقیق‌تری بگیرند و در برابر اختلالات عملیاتی آمادگی بیشتری داشته باشند.
+
+Secondary Paragraph
+
+از شناخت ساختار سازمان تا تحلیل عملکرد و پیشنهاد برنامه‌های عملیاتی؛ OPTIQ مسیری برای حرکت از مدیریت سنتی به تصمیم‌گیری هوشمند فراهم می‌کند.
+
+Brand Slogan
+
+Think Smarter. Operate Better.
+
+CTA Buttons
+
+Primary CTA:
+آشنایی با OPTIQ
+
+Secondary CTA:
+درخواست جلسه معرفی
+
+Do not rewrite, shorten, or modify the provided Persian content.
+
+5. VISUAL DESIGN DIRECTION
+
+Create a distinctive and memorable hero section.
+
+The design should communicate:
+
+• Industrial intelligence
+• Operational optimization
+• Advanced artificial intelligence
+• Data-driven decision-making
+• Enterprise reliability
+• Technological innovation
+
+Layout
+
+Create a modern, spacious hero layout with strong visual hierarchy.
+
+The content should be easy to scan and understand.
+
+The main headline must be the dominant textual element.
+
+Use generous whitespace.
+
+Avoid unnecessary decorative elements.
+
+Typography
+
+Use a modern Persian typeface.
+
+Recommended Persian fonts:
+
+• Vazirmatn
+• Estedad
+• Peyda
+
+Use a clean modern sans-serif font for English text.
+
+Typography should feel premium, technical, and professional.
+
+6. SIGNATURE VISUAL ELEMENT
+
+Create an original visual element that represents OPTIQ’s core concept.
+
+The visual should communicate the connection between:
+
+• Human resources
+• Industrial equipment
+• Production processes
+• Operational data
+• Artificial intelligence
+• Management decisions
+
+Suggested concept:
+
+Alireza Amini, [30.12.2026 15:30]
+An abstract intelligent operational network with interconnected nodes, data pathways, and a central intelligence core.
+
+Use the official OPTIQ palette.
+
+The visual must feel like a sophisticated industrial intelligence system.
+
+Avoid generic AI illustrations, robots, humanoid AI characters, and unrelated stock photography.
+
+If an existing OPTIQ logo is available in the project assets, use it without modification.
+
+7. CTA DESIGN
+
+Primary button:
+
+• Visually prominent.
+• Use the official orange accent strategically.
+• Smooth hover animation.
+• Clear readable Persian typography.
+
+Secondary button:
+
+• More subtle visual treatment.
+• Use petrol blue, teal, or transparent styling.
+• Maintain strong readability.
+
+Both buttons must have appropriate destinations if those destinations already exist.
+
+Do not create fake navigation destinations.
+
+8. ANIMATIONS AND INTERACTIONS
+
+Implement subtle premium animations:
+
+• Smooth entrance animation for the headline and description.
+• Gentle movement in the abstract operational visual.
+• Subtle hover effects on CTA buttons.
+• Smooth transitions between interactive states.
+
+Animations must be lightweight and optimized.
+
+Respect prefers-reduced-motion accessibility settings.
+
+9. RESPONSIVE DESIGN
+
+The section must work perfectly on:
+
+• Large desktop screens
+• Standard laptops
+• Tablets
+• Mobile phones
+
+On mobile:
+
+• Maintain correct RTL alignment.
+• Keep the headline readable.
+• Stack content logically.
+• Ensure buttons are easy to tap.
+• Prevent horizontal overflow.
+• Simplify complex visual elements when necessary.
+
+10. TECHNICAL REQUIREMENTS
+
+Before implementation:
+
+1. Inspect the existing project structure.
+2. Identify the current frontend framework.
+3. Review existing components and styles.
+4. Identify available fonts and logo assets.
+5. Follow the existing architecture.
+
+During implementation:
+
+• Use reusable components.
+• Maintain clean and modular code.
+• Use semantic HTML.
+• Ensure accessibility.
+• Optimize performance.
+• Avoid unnecessary dependencies.
+• Do not break existing functionality.
+
+Do not rebuild the entire website.
+
+Only implement the Hero Section.
+
+11. DESIGN CONSISTENCY
+
+This Hero Section establishes the visual foundation for the entire OPTIQ website.
+
+Future sections must follow the same:
+
+• Color system
+• Typography
+• Spacing principles
+• Button styles
+• Visual language
+• Animation philosophy
+
+The final result should feel like a premium international Industrial AI platform.
+
+12. FINAL QUALITY CHECK
+
+Before finishing, verify:
+
+• All Persian text is correct.
+• RTL and LTR directions work properly.
+• All five brand colors are used consistently.
+• No unrelated colors have been introduced.
+• The layout is responsive.
+• Buttons work correctly.
+• No existing project functionality is broken.
+
+After implementation, provide a short report containing:
+
+1. Files created.
+2. Files modified.
+3. Components implemented.
+4. Any remaining issues.
+
+Alireza Amini, [30.12.2026 15:31]
+OPTIQ WEBSITE — SECTION 02
+
+BEYOND A REPORTING SYSTEM
+
+1. ROLE
+
+Act as a senior UI/UX designer and frontend developer specializing in premium enterprise SaaS platforms, industrial intelligence, and AI-powered business solutions.
+
+Your task is to design and implement the second section of the OPTIQ homepage.
+
+This section comes immediately after the Hero Section.
+
+IMPORTANT:
+Maintain complete visual consistency with the previously implemented Hero Section.
+
+Do not redesign the existing Hero Section.
+
+Only implement this new section.
+
+⸻
+
+2. SECTION OBJECTIVE
+
+Section Title:
+
+Beyond a Reporting System
+
+Persian Title:
+
+فراتر از یک سیستم گزارش‌گیری
+
+The purpose of this section is to explain why OPTIQ is different from traditional reporting systems.
+
+The visitor should understand that industrial organizations face complex operational environments involving multiple resources, constraints, data sources, and management decisions.
+
+Traditional reporting systems mainly display information.
+
+OPTIQ aims to connect operational information, organizational resources, constraints, and business objectives to support better decision-making.
+
+The section must visually communicate this distinction.
+
+⸻
+
+3. OFFICIAL BRAND IDENTITY
+
+Use the existing OPTIQ brand identity.
+
+Official color palette:
+
+Deep Navy:
+#081F2C
+
+Petrol Blue:
+#115269
+
+Teal:
+#2A8796
+
+Orange:
+#F77127
+
+Warm Cream:
+#F8F0DB
+
+IMPORTANT:
+
+Do not introduce any unrelated colors.
+
+Use the same typography, button language, visual effects, gradients, and spacing principles established in Section 01.
+
+The overall aesthetic must remain premium, modern, minimal, and technology-oriented.
+
+⸻
+
+4. EXACT CONTENT
+
+Use the following Persian content exactly as provided.
+
+Do not rewrite, summarize, or remove any sentences.
+
+Main Heading
+
+فراتر از یک سیستم گزارش‌گیری
+
+Paragraph 01
+
+سازمان‌های تولیدی هر روز با حجم گسترده‌ای از اطلاعات، منابع، محدودیت‌ها و تصمیم‌های عملیاتی روبه‌رو هستند.
+
+Paragraph 02
+
+اطلاعات مربوط به نیروی انسانی، تجهیزات، ظرفیت تولید، سفارش‌ها، مصرف انرژی و فرآیندهای سازمانی معمولاً در بخش‌ها و سیستم‌های مختلف پراکنده‌اند.
+
+Paragraph 03
+
+این پراکندگی، دید جامع مدیران نسبت به وضعیت واقعی سازمان را دشوار می‌کند.
+
+Paragraph 04
+
+OPTIQ با هدف پاسخ به همین چالش طراحی شده است.
+
+Paragraph 05
+
+OPTIQ یک پلتفرم هوشمند مبتنی بر هوش مصنوعی (Artificial Intelligence) و الگوریتم‌های بهینه‌سازی (Optimization Algorithms) است که با شناخت ساختار و شرایط واقعی هر سازمان، داده‌های عملیاتی را به اطلاعات قابل تحلیل و پیشنهادهای تصمیم‌سازی تبدیل می‌کند.
+
+Paragraph 06
+
+هدف ما صرفاً نمایش اطلاعات نیست؛ بلکه ایجاد ارتباط میان داده‌ها، منابع، محدودیت‌ها و اهداف سازمان برای کمک به تصمیم‌گیری بهتر است.
+
+Paragraph 07
+
+OPTIQ به سازمان کمک می‌کند وضعیت موجود را بهتر بشناسد، آینده عملیاتی را تحلیل کند و برای شرایط مختلف، تصمیم‌های آگاهانه‌تری بگیرد.
+
+⸻
+
+5. LAYOUT AND VISUAL COMPOSITION
+
+Create an editorial-style enterprise technology section.
+
+The layout should combine strong typography with an original visual representation of industrial intelligence.
+
+Suggested structure:
+
+• Main heading and introductory content.
+• A visual representation of fragmented industrial information.
+• A central OPTIQ intelligence concept.
+• A visual representation of connected information and decision support.
+• Remaining explanatory paragraphs.
+
+Use a balanced two-column composition on desktop.
+
+The text should have enough space and must remain comfortable to read.
+
+Avoid placing all paragraphs into one oversized text block.
+
+Create a clear visual hierarchy between the heading, paragraphs, and visual elements.
+
+⸻
+
+6. SIGNATURE VISUAL CONCEPT
+
+Create a sophisticated visual composition illustrating:
+
+FRAGMENTED OPERATIONAL DATA → OPTIQ INTELLIGENCE → BETTER DECISION-MAKING
+
+Left Side: Fragmented Data
+
+Represent the following industrial information categories as individual visual cards or nodes:
+
+1. Human Resources
+2. Industrial Equipment
+3. Production Capacity
+4. Orders
+5. Energy Consumption
+6. Organizational Processes
+
+Each category should have a minimal and elegant visual icon.
+
+The cards should initially appear visually separated.
+
+Alireza Amini, [30.12.2026 15:31]
+Center: OPTIQ Intelligence
+
+Create a central visual element representing OPTIQ.
+
+Use the OPTIQ brand name and an abstract intelligence-core concept.
+
+Connect the individual information nodes to this central element using subtle visual pathways.
+
+Right Side: Decision Intelligence
+
+Represent the transformation of disconnected information into connected, structured, and analyzable operational intelligence.
+
+Use elegant visual elements such as:
+
+• Connected nodes
+• Data pathways
+• Structured information cards
+• Decision flow indicators
+
+IMPORTANT:
+
+This is a conceptual brand visualization.
+
+Do not create fake dashboards, fake performance metrics, fabricated statistics, or misleading representations of currently available product features.
+
+The visual should explain the product philosophy, not pretend to be a screenshot of the actual platform.
+
+⸻
+
+7. VISUAL STYLE
+
+Use:
+
+• Sophisticated gradients based on the official OPTIQ palette.
+• Deep navy backgrounds where appropriate.
+• Petrol blue and teal for visual depth.
+• Orange for important highlights.
+• Warm cream for readable typography.
+• Subtle glassmorphism.
+• Fine borders and elegant card surfaces.
+• Controlled ambient lighting.
+
+Use orange sparingly.
+
+The section should feel connected to the Hero Section without looking like an identical repetition.
+
+Avoid generic corporate illustrations.
+
+Avoid excessive glowing effects.
+
+Avoid unnecessary decorative graphics.
+
+⸻
+
+8. TYPOGRAPHY AND RTL
+
+All Persian content must use RTL direction.
+
+English technical terms must preserve correct LTR direction.
+
+Use the existing Persian font from Section 01.
+
+Recommended fonts if no existing font is configured:
+
+• Vazirmatn
+• Estedad
+• Peyda
+
+Ensure proper line height and paragraph spacing.
+
+The heading must be visually prominent without sacrificing readability.
+
+⸻
+
+9. ANIMATIONS
+
+Implement subtle scroll-triggered animations.
+
+Suggested behavior:
+
+1. The heading and paragraphs appear smoothly as the section enters the viewport.
+2. Individual industrial data cards appear progressively.
+3. Connection pathways become visible gradually.
+4. The central OPTIQ element receives a subtle visual emphasis.
+5. The final connected-data visualization becomes visually clear.
+
+Keep animations lightweight.
+
+Avoid distracting or continuous movement.
+
+Respect prefers-reduced-motion accessibility settings.
+
+⸻
+
+10. RESPONSIVE DESIGN
+
+Optimize the section for:
+
+• Large desktop
+• Laptop
+• Tablet
+• Mobile
+
+On desktop:
+
+Use a sophisticated two-column layout.
+
+On mobile:
+
+Reorganize the information into a vertical composition.
+
+Ensure that the data visualization remains understandable.
+
+Do not allow horizontal overflow.
+
+Maintain proper RTL alignment.
+
+Make sure all paragraphs remain readable.
+
+⸻
+
+11. TECHNICAL REQUIREMENTS
+
+Before implementation:
+
+1. Inspect the existing project structure.
+2. Review the Hero Section implementation.
+3. Identify existing global styles and design tokens.
+4. Reuse existing typography and components.
+5. Follow the established architecture.
+
+During implementation:
+
+• Create reusable components.
+• Keep the code modular.
+• Use semantic HTML.
+• Optimize rendering performance.
+• Avoid unnecessary dependencies.
+• Maintain accessibility.
+• Do not modify the existing Hero Section.
+
+Do not create additional homepage sections.
+
+Only implement Section 02.
+
+⸻
+
+12. FINAL QUALITY CHECK
+
+Before completing the task, verify:
+
+• All Persian text is displayed exactly as provided.
+• RTL and LTR directions work correctly.
+• The official five-color palette is respected.
+• The section visually matches Section 01.
+• The conceptual data visualization is clear.
+• No fabricated product capabilities are presented.
+• All responsive layouts work correctly.
+• Animations are smooth and lightweight.
+• Existing website functionality remains intact.
+
+After implementation, provide a report containing:
+
+1. Files created.
+2. Files modified.
+3. Components implemented.
+4. Any remaining issues.
+
+Alireza Amini, [30.12.2026 15:32]
+OPTIQ WEBSITE — SECTION 03
+
+INDUSTRIAL OPERATIONAL CHALLENGES
+
+1. ROLE
+
+Act as a senior UI/UX designer and frontend developer specializing in premium enterprise SaaS platforms, industrial intelligence, and AI-powered industrial solutions.
+
+Your task is to design and implement the third section of the OPTIQ website homepage.
+
+This section comes immediately after Section 02.
+
+IMPORTANT:
+
+Maintain complete visual consistency with the previously implemented sections.
+
+Do not redesign or modify Sections 01 and 02.
+
+Only implement Section 03.
+
+⸻
+
+2. SECTION OBJECTIVE
+
+This section introduces the operational challenges that modern manufacturing organizations face.
+
+The purpose is to help factory owners, CEOs, and operations managers recognize the complexity of managing industrial operations.
+
+The visitor should understand that industrial management involves much more than controlling production lines.
+
+The section must communicate six major operational challenges and establish why a platform like OPTIQ is relevant.
+
+The overall message:
+
+The problem is not simply a lack of information. The real challenge is transforming information into better decisions.
+
+⸻
+
+3. OFFICIAL OPTIQ BRAND IDENTITY
+
+Use the established OPTIQ design system.
+
+Official brand colors:
+
+Deep Navy:
+#081F2C
+
+Petrol Blue:
+#115269
+
+Teal:
+#2A8796
+
+Orange:
+#F77127
+
+Warm Cream:
+#F8F0DB
+
+STRICT COLOR RULES:
+
+• Do not introduce purple.
+• Do not introduce unrelated bright blue.
+• Do not create a new color palette.
+• Maintain consistency with Sections 01 and 02.
+
+Use deep navy and petrol blue for backgrounds.
+
+Use teal for secondary visual elements.
+
+Use orange strategically for important highlights, numbers, and interactive details.
+
+Use warm cream for typography and readable content.
+
+Maintain the existing typography, spacing, border styles, gradients, and visual language.
+
+⸻
+
+4. EXACT CONTENT
+
+All provided Persian content must be preserved exactly.
+
+Do not rewrite, shorten, remove, or summarize any sentences.
+
+Main Heading
+
+مدیریت عملیات در دنیای پیچیده امروز
+
+Introduction — Paragraph 01
+
+مدیریت یک مجموعه تولیدی فقط به معنای کنترل خطوط تولید نیست.
+
+Paragraph 02
+
+مدیران باید به‌صورت هم‌زمان ظرفیت تولید، نیروی انسانی، تجهیزات، سفارش‌ها، زمان، انرژی و محدودیت‌های مختلف را مدیریت کنند.
+
+Paragraph 03
+
+در چنین محیطی، حتی یک اختلال کوچک می‌تواند برنامه‌های عملیاتی را تحت تأثیر قرار دهد.
+
+Challenges Heading
+
+چالش‌هایی که سازمان‌ها با آن مواجه‌اند:
+
+Challenge 01
+
+Title:
+پراکندگی اطلاعات
+
+Description:
+اطلاعات حیاتی سازمان در واحدها و سیستم‌های مختلف قرار دارد و ایجاد یک تصویر جامع از وضعیت عملیات دشوار است.
+
+Challenge 02
+
+Title:
+تخصیص غیربهینه منابع
+
+Description:
+عدم شناخت دقیق ظرفیت واقعی منابع می‌تواند باعث اتلاف زمان، انرژی، نیروی انسانی و تجهیزات شود.
+
+Challenge 03
+
+Title:
+اختلالات پیش‌بینی‌نشده
+
+Description:
+قطعی برق، خرابی تجهیزات، کمبود نیروی انسانی و تغییرات سفارش‌ها می‌توانند برنامه‌های عملیاتی را مختل کنند.
+
+Challenge 04
+
+Title:
+پیچیدگی برنامه‌ریزی تولید
+
+Description:
+هماهنگ‌کردن سفارش‌ها، ظرفیت خطوط تولید، منابع موجود و محدودیت‌های زمانی، تصمیم‌گیری را پیچیده می‌کند.
+
+Challenge 05
+
+Title:
+وابستگی به تصمیم‌های فردی
+
+Description:
+در بسیاری از سازمان‌ها، بخش مهمی از تصمیم‌های عملیاتی به تجربه شخصی مدیران وابسته است و اطلاعات تحلیلی کافی در دسترس نیست.
+
+Challenge 06
+
+Title:
+نبود دید یکپارچه از عملکرد
+
+Description:
+بدون شاخص‌های مشخص و اطلاعات یکپارچه، شناسایی نقاط ضعف و فرصت‌های بهبود دشوار خواهد بود.
+
+Final Statement
+
+مسئله فقط کمبود اطلاعات نیست؛ مسئله، تبدیل اطلاعات به تصمیم درست است.
+
+Closing Text
+
+OPTIQ برای پاسخ به همین نیاز شکل گرفته است.
+
+⸻
+
+5. SECTION LAYOUT
+
+Create a sophisticated editorial-style layout.
+
+The section should have three distinct visual areas.
+
+AREA A — INTRODUCTION
+
+Place the main heading prominently.
+
+Below it, display the three introductory paragraphs.
+
+Use a clean layout with generous whitespace.
+
+Consider using a two-column composition on desktop:
+
+• One side: main heading and introduction.
+• Other side: an abstract industrial operations illustration.
+
+Alireza Amini, [30.12.2026 15:32]
+The illustration should represent the complexity of coordinating multiple industrial resources.
+
+Do not use generic stock photography.
+
+AREA B — SIX OPERATIONAL CHALLENGE CARDS
+
+Create six visually distinct cards.
+
+Desktop layout:
+
+3 columns × 2 rows.
+
+Tablet layout:
+
+2 columns.
+
+Mobile layout:
+
+1 column.
+
+Each card must contain:
+
+1. Number (01–06).
+2. Minimal custom icon.
+3. Challenge title.
+4. Full Persian description.
+
+CARD DESIGN:
+
+Use dark navy and petrol blue surfaces.
+
+Use subtle teal borders.
+
+Use orange for selected numerical details and small visual highlights.
+
+Use warm cream for text.
+
+Cards should have:
+
+• Refined rounded corners.
+• Subtle depth.
+• Elegant borders.
+• Controlled transparency.
+• Consistent internal spacing.
+• Clear typography hierarchy.
+
+Each card should have a unique visual detail related to its challenge.
+
+ICON CONCEPTS
+
+Challenge 01 — Information Fragmentation:
+
+Represent disconnected information nodes.
+
+Challenge 02 — Suboptimal Resource Allocation:
+
+Represent resource distribution and capacity.
+
+Challenge 03 — Unexpected Disruptions:
+
+Represent operational interruptions or warning signals.
+
+Challenge 04 — Production Planning Complexity:
+
+Represent interconnected planning elements and timelines.
+
+Challenge 05 — Individual Decision Dependency:
+
+Represent a human decision-making process.
+
+Challenge 06 — Lack of Integrated Performance Visibility:
+
+Represent multiple data sources becoming a unified view.
+
+Use a consistent icon style across all six cards.
+
+Avoid cartoon-style illustrations.
+
+⸻
+
+6. FINAL STATEMENT DESIGN
+
+This is the most important visual moment of Section 03.
+
+Create a distinctive concluding area after the six challenge cards.
+
+Main Statement:
+
+مسئله فقط کمبود اطلاعات نیست؛ مسئله، تبدیل اطلاعات به تصمیم درست است.
+
+This statement must receive strong visual emphasis.
+
+Design direction:
+
+• Large and elegant Persian typography.
+• Warm cream as the primary text color.
+• Highlight the phrase “تصمیم درست” using OPTIQ orange.
+• Use a subtle background gradient based on deep navy, petrol blue, and teal.
+• Add a minimal abstract visual detail suggesting the transformation of information into decisions.
+
+Below the statement, display:
+
+OPTIQ برای پاسخ به همین نیاز شکل گرفته است.
+
+Use a slightly smaller but prominent typography style.
+
+The final area should feel like a strong conclusion and naturally prepare the visitor for the next section of the website.
+
+⸻
+
+7. VISUAL LANGUAGE
+
+Maintain the premium enterprise technology aesthetic.
+
+Use:
+
+• Subtle gradients.
+• Fine borders.
+• Minimal icons.
+• Controlled glassmorphism.
+• Sophisticated card surfaces.
+• Subtle background lighting.
+• Balanced whitespace.
+
+Avoid:
+
+• Excessive animations.
+• Excessive glowing effects.
+• Generic dashboard screenshots.
+• Fake statistics.
+• Unnecessary decorative elements.
+• Overly complicated visual compositions.
+
+The section should look professional enough for an international industrial AI company.
+
+⸻
+
+8. TYPOGRAPHY AND RTL
+
+All Persian text must use proper RTL direction.
+
+English technical terms, if used in icon labels, must maintain LTR direction.
+
+Reuse the Persian font configured in previous sections.
+
+Ensure:
+
+• Excellent readability.
+• Appropriate line height.
+• Consistent font weights.
+• Correct paragraph alignment.
+• Proper spacing between cards.
+
+Do not allow text overflow inside cards.
+
+⸻
+
+9. ANIMATIONS AND INTERACTIONS
+
+Implement lightweight scroll-based animations.
+
+Suggested behavior:
+
+1. Introduction content fades in smoothly.
+2. Challenge cards appear progressively as the user scrolls.
+3. Card hover effects subtly emphasize borders and visual elements.
+4. The final statement appears with a refined entrance animation.
+
+Animations must remain subtle and professional.
+
+Respect prefers-reduced-motion.
+
+Do not use aggressive animations or distracting movement.
+
+⸻
+
+10. RESPONSIVE DESIGN
+
+Ensure the section works perfectly on:
+
+• Large desktop screens.
+• Standard laptops.
+• Tablets.
+• Mobile phones.
+
+On mobile:
+
+• Use a single-column card layout.
+• Maintain proper RTL alignment.
+
+Alireza Amini, [30.12.2026 15:32]
+• Keep card descriptions readable.
+• Avoid excessive vertical spacing.
+• Ensure all icons and numbers remain properly aligned.
+• Prevent horizontal scrolling.
+
+⸻
+
+11. TECHNICAL IMPLEMENTATION
+
+Before coding:
+
+1. Inspect the existing project structure.
+2. Review Sections 01 and 02.
+3. Identify existing reusable components.
+4. Reuse existing global design tokens.
+5. Follow the established architecture.
+
+During implementation:
+
+• Use reusable components for challenge cards.
+• Store challenge content in a structured data array where appropriate.
+• Use semantic HTML.
+• Maintain accessibility.
+• Optimize performance.
+• Avoid unnecessary dependencies.
+
+Do not modify existing sections.
+
+Do not create additional homepage sections.
+
+Only implement Section 03.
+
+⸻
+
+12. FINAL QUALITY CHECK
+
+Verify:
+
+• All Persian text is preserved exactly.
+• All six challenges are present.
+• Challenge numbering is correct.
+• The six cards have consistent styling.
+• The official OPTIQ palette is respected.
+• RTL layout works correctly.
+• Mobile responsiveness is correct.
+• Animations are smooth.
+• No fake product capabilities are introduced.
+• Previous sections remain unchanged.
+
+After implementation, provide a report containing:
+
+1. Files created.
+2. Files modified.
+3. Components implemented.
+4. Any remaining issues.
+
+Alireza Amini, [30.12.2026 15:34]
+OPTIQ WEBSITE — SECTION 04
+
+FROM FRAGMENTED DATA TO INTELLIGENT DECISIONS
+
+1. ROLE
+
+Act as a senior UI/UX designer and frontend developer specializing in premium enterprise SaaS platforms, industrial intelligence, and AI-powered operational optimization.
+
+Your task is to design and implement Section 04 of the OPTIQ website homepage.
+
+This section comes immediately after Section 03.
+
+IMPORTANT:
+
+Maintain complete visual consistency with all previously implemented sections.
+
+Do not redesign or modify Sections 01, 02, or 03.
+
+Only implement Section 04.
+
+⸻
+
+2. SECTION OBJECTIVE
+
+This section explains how OPTIQ approaches industrial operational intelligence.
+
+The visitor must understand the process through which OPTIQ connects organizational information, understands operational conditions, analyzes data, applies optimization approaches, and supports management decisions.
+
+The central concept:
+
+FROM FRAGMENTED DATA TO INTELLIGENT DECISIONS.
+
+This section should make the OPTIQ methodology understandable through both text and visual storytelling.
+
+It should communicate that OPTIQ is not simply a reporting dashboard.
+
+It is designed to establish connections between organizational structures, available resources, operational constraints, business objectives, and management decisions.
+
+⸻
+
+3. OFFICIAL OPTIQ BRAND IDENTITY
+
+Use the established OPTIQ design system.
+
+Official color palette:
+
+Deep Navy:
+#081F2C
+
+Petrol Blue:
+#115269
+
+Teal:
+#2A8796
+
+Orange:
+#F77127
+
+Warm Cream:
+#F8F0DB
+
+STRICT RULES:
+
+• Do not introduce purple.
+• Do not introduce unrelated bright blue.
+• Do not create a new color palette.
+• Maintain consistency with all previous sections.
+
+Color usage:
+
+• Deep Navy for primary backgrounds.
+• Petrol Blue for secondary surfaces.
+• Teal for connected elements and technology-inspired details.
+• Orange for important highlights and active states.
+• Warm Cream for primary typography.
+
+Reuse existing typography, gradients, spacing, borders, and visual design tokens.
+
+⸻
+
+4. EXACT CONTENT
+
+IMPORTANT:
+
+Use all provided Persian content exactly as written.
+
+Do not rewrite, shorten, summarize, or remove any sentence.
+
+Main Heading
+
+از داده‌های پراکنده تا تصمیم‌های هوشمند
+
+Introduction — Paragraph 01
+
+OPTIQ با ایجاد یک لایه هوشمند تصمیم‌سازی، تلاش می‌کند ارتباط میان بخش‌های مختلف عملیات سازمان را برقرار کند.
+
+Paragraph 02
+
+این پلتفرم با شناخت ساختار سازمان، منابع در دسترس، ظرفیت‌ها، محدودیت‌ها و اهداف عملیاتی، امکان تحلیل جامع‌تر شرایط و ارائه پیشنهادهای بهینه را فراهم می‌کند.
+
+Process Heading
+
+رویکرد OPTIQ در چهار مرحله:
+
+STEP 01
+
+Number:
+01
+
+Persian Title:
+شناخت سازمان
+
+English Title:
+Organizational Understanding
+
+Description:
+
+شناخت ساختار سازمانی، واحدهای مختلف، منابع انسانی، تجهیزات، ظرفیت‌ها، فرآیندها و محدودیت‌های عملیاتی.
+
+STEP 02
+
+Number:
+02
+
+Persian Title:
+یکپارچه‌سازی و تحلیل داده
+
+English Title:
+Data Integration & Analysis
+
+Description:
+
+جمع‌آوری و یکپارچه‌سازی اطلاعات عملیاتی و تحلیل ارتباط میان داده‌های مختلف سازمان.
+
+STEP 03
+
+Number:
+03
+
+Persian Title:
+هوشمندسازی و بهینه‌سازی
+
+English Title:
+Intelligence & Optimization
+
+Description:
+
+استفاده از هوش مصنوعی و الگوریتم‌های بهینه‌سازی برای تحلیل شرایط، شناسایی فرصت‌ها و بررسی سناریوهای عملیاتی.
+
+STEP 04
+
+Number:
+04
+
+Persian Title:
+پشتیبانی از تصمیم‌گیری
+
+English Title:
+Decision Support
+
+Description:
+
+ارائه پیشنهادهای مدیریتی، برنامه‌های جایگزین و اطلاعات تحلیلی برای کمک به تصمیم‌گیری دقیق‌تر و سریع‌تر.
+
+Final Statement
+
+هر سازمان متفاوت است؛ راهکار هوشمند آن نیز باید متناسب با همان سازمان طراحی شود.
+
+⸻
+
+5. MAIN LAYOUT
+
+Create an elegant, sophisticated, premium enterprise technology section.
+
+The section should have three main visual areas.
+
+AREA A — INTRODUCTION
+
+Display the main heading prominently.
+
+Below it, display the two introductory paragraphs.
+
+Use generous whitespace.
+
+Create a strong visual hierarchy between the heading and paragraphs.
+
+The introduction should feel connected to the previous section while introducing a new visual experience.
+
+AREA B — FOUR-STEP INTELLIGENCE WORKFLOW
+
+This is the most important part of the section.
+
+Alireza Amini, [30.12.2026 15:34]
+Create an original four-stage workflow visualization.
+
+The four stages must be visually connected and communicate a continuous operational intelligence process.
+
+DESKTOP LAYOUT:
+
+Use four interconnected cards arranged horizontally.
+
+Each card should have:
+
+• Large step number.
+• Minimal custom icon.
+• Persian title.
+• English subtitle.
+• Complete Persian description.
+• Subtle visual detail related to the stage.
+
+Connect the cards using elegant lines or pathways.
+
+The visual connection should clearly communicate that the four stages belong to one continuous process.
+
+TABLET LAYOUT:
+
+Use a two-column arrangement.
+
+MOBILE LAYOUT:
+
+Use a vertical timeline or sequential card layout.
+
+Ensure that the process remains understandable on smaller screens.
+
+⸻
+
+6. DESIGN DETAILS FOR EACH STEP
+
+STEP 01 — ORGANIZATIONAL UNDERSTANDING
+
+Visual concept:
+
+An organizational structure consisting of interconnected departments, people, equipment, and resources.
+
+Suggested visual elements:
+
+• Organizational nodes.
+• Department connections.
+• Resource icons.
+• Structural diagrams.
+
+The visual should communicate understanding the organization’s actual structure.
+
+STEP 02 — DATA INTEGRATION & ANALYSIS
+
+Visual concept:
+
+Multiple disconnected information sources becoming connected through an organized data structure.
+
+Suggested visual elements:
+
+• Data nodes.
+• Connecting pathways.
+• Information streams.
+• Structured data representations.
+
+The visual should communicate integration and analysis.
+
+STEP 03 — INTELLIGENCE & OPTIMIZATION
+
+Visual concept:
+
+An intelligent analytical core that examines different operational conditions and optimization scenarios.
+
+Suggested visual elements:
+
+• An abstract intelligence core.
+• Optimization pathways.
+• Scenario connections.
+• Analytical visual patterns.
+
+IMPORTANT:
+
+Make this card slightly more visually prominent than the others.
+
+Use the official OPTIQ orange and teal strategically.
+
+This stage represents one of the central value propositions of OPTIQ.
+
+Do not use fabricated performance metrics or claim that specific optimization capabilities are already operational unless they exist in the project.
+
+STEP 04 — DECISION SUPPORT
+
+Visual concept:
+
+Analytical information transformed into structured management recommendations and alternative operational plans.
+
+Suggested visual elements:
+
+• Decision pathways.
+• Alternative scenarios.
+• Structured recommendation cards.
+• Decision nodes.
+
+The visual must communicate management decision support.
+
+Do not create fake dashboards or misleading screenshots of the actual product.
+
+⸻
+
+7. SIGNATURE VISUAL EXPERIENCE
+
+Create a distinctive visual connection between the four stages.
+
+The overall workflow should visually communicate:
+
+ORGANIZATION
+↓
+DATA
+↓
+INTELLIGENCE
+↓
+DECISIONS
+
+Use animated connection pathways between the stages.
+
+The transitions should be subtle and sophisticated.
+
+Consider using a gradual teal light effect along the workflow connection lines.
+
+Use orange to highlight the active stage.
+
+Do not make the animation look like a gaming interface.
+
+The final result should feel like a serious enterprise Industrial AI product.
+
+⸻
+
+8. FINAL STATEMENT
+
+At the end of the workflow, create a visually distinctive concluding area.
+
+Display the following statement exactly:
+
+هر سازمان متفاوت است؛ راهکار هوشمند آن نیز باید متناسب با همان سازمان طراحی شود.
+
+This statement communicates the importance of organizational context and customized operational intelligence.
+
+Design direction:
+
+• Large Persian typography.
+• Warm Cream primary text.
+• Highlight important words using Teal or Orange.
+• Deep Navy background.
+• Subtle atmospheric gradient.
+• Minimal decorative visual elements.
+
+This closing statement should feel like an important brand philosophy.
+
+Do not add extra marketing copy.
+
+⸻
+
+9. TYPOGRAPHY AND RTL
+
+All Persian text must use proper RTL direction.
+
+English subtitles must maintain correct LTR direction.
+
+Reuse the Persian font configured in previous sections.
+
+Recommended fonts if needed:
+
+• Vazirmatn
+• Estedad
+• Peyda
+
+Ensure:
+
+• Excellent readability.
+
+Alireza Amini, [30.12.2026 15:34]
+• Correct line height.
+• Consistent font weights.
+• Proper spacing between Persian and English text.
+• No text overflow.
+
+⸻
+
+10. ANIMATIONS AND INTERACTIONS
+
+Implement lightweight scroll-based animations.
+
+Suggested animation sequence:
+
+1. Introduction text appears smoothly.
+2. The first workflow card becomes visible.
+3. Connection lines gradually appear.
+4. The second card becomes active.
+5. The third card receives a subtle orange/teal emphasis.
+6. The fourth card appears.
+7. The final statement fades in.
+
+Add subtle hover effects to the four cards.
+
+Avoid aggressive animations.
+
+Respect prefers-reduced-motion accessibility settings.
+
+Animations should not negatively affect website performance.
+
+⸻
+
+11. RESPONSIVE DESIGN
+
+Ensure full responsiveness across:
+
+• Large desktop screens.
+• Standard laptops.
+• Tablets.
+• Mobile phones.
+
+On desktop:
+
+Display the four cards horizontally.
+
+On tablet:
+
+Use a balanced two-column layout.
+
+On mobile:
+
+Use a vertical workflow.
+
+Maintain:
+
+• Correct RTL layout.
+• Readable typography.
+• Consistent spacing.
+• Proper card proportions.
+• Clear process connections.
+
+Prevent horizontal overflow.
+
+⸻
+
+12. TECHNICAL REQUIREMENTS
+
+Before implementation:
+
+1. Inspect the existing project structure.
+2. Review Sections 01, 02, and 03.
+3. Identify existing design tokens.
+4. Reuse existing components and styles.
+5. Follow the established architecture.
+
+During implementation:
+
+• Create reusable workflow components.
+• Store the four steps in a structured data array where appropriate.
+• Use semantic HTML.
+• Maintain accessibility.
+• Optimize performance.
+• Avoid unnecessary dependencies.
+• Keep the implementation modular.
+
+Do not modify existing sections.
+
+Do not create additional homepage sections.
+
+Only implement Section 04.
+
+⸻
+
+13. FINAL QUALITY CHECK
+
+Before completing the implementation, verify:
+
+• All Persian content is preserved exactly.
+• All four stages are present.
+• Step numbering is correct.
+• English subtitles display correctly.
+• RTL and LTR directions work properly.
+• The official OPTIQ palette is respected.
+• The third stage has appropriate visual emphasis.
+• The workflow is visually connected.
+• Mobile responsiveness works correctly.
+• Animations are smooth and lightweight.
+• No fabricated product capabilities are presented.
+• Previous sections remain unchanged.
+
+After implementation, provide a report containing:
+
+1. Files created.
+2. Files modified.
+3. Components implemented.
+4. Any remaining issues.
+
+Alireza Amini, [30.12.2026 15:35]
+OPTIQ WEBSITE — SECTION 05
+
+INTELLIGENT CAPABILITIES
+
+1. ROLE
+
+Act as a senior UI/UX designer and frontend developer specializing in premium enterprise SaaS platforms, industrial intelligence, and AI-powered operational management systems.
+
+Your task is to design and implement Section 05 of the OPTIQ website homepage.
+
+This section introduces the eight major capabilities of the OPTIQ platform.
+
+IMPORTANT:
+
+This section must maintain complete visual consistency with Sections 01, 02, 03, and 04.
+
+Do not redesign or modify previously implemented sections.
+
+Only implement Section 05.
+
+⸻
+
+2. SECTION OBJECTIVE
+
+The purpose of this section is to introduce the intelligent capabilities of OPTIQ and demonstrate the range of operational problems and management activities that the platform is designed to support.
+
+The visitor should understand that OPTIQ is a comprehensive industrial operations intelligence platform rather than a simple reporting tool.
+
+The section must communicate:
+
+• Organizational Intelligence
+• Resource Management
+• Production Planning
+• Disruption Management
+• Predictive Intelligence
+• AI Management Copilot
+• Performance Intelligence
+• Decision Support and Simulation
+
+Create a premium capabilities showcase that makes these eight capabilities easy to understand and visually engaging.
+
+⸻
+
+3. OFFICIAL OPTIQ BRAND IDENTITY
+
+Use the established OPTIQ design system.
+
+OFFICIAL COLOR PALETTE:
+
+Deep Navy:
+#081F2C
+
+Petrol Blue:
+#115269
+
+Teal:
+#2A8796
+
+Orange:
+#F77127
+
+Warm Cream:
+#F8F0DB
+
+STRICT COLOR RULES:
+
+• Do not introduce purple.
+• Do not introduce unrelated bright blue.
+• Do not create a new color palette.
+• Do not use random accent colors for individual cards.
+
+Maintain the established OPTIQ visual identity.
+
+Color Application
+
+Deep Navy:
+Main background and primary card surfaces.
+
+Petrol Blue:
+Secondary surfaces, gradients, and card backgrounds.
+
+Teal:
+Icons, technical visualizations, and interactive details.
+
+Orange:
+Numbering, important highlights, and selected visual accents.
+
+Warm Cream:
+Primary text and headings.
+
+Reuse existing typography, global styles, spacing principles, border radius, gradients, and design tokens.
+
+⸻
+
+4. EXACT CONTENT
+
+IMPORTANT:
+
+All Persian content must be preserved exactly as provided.
+
+Do not rewrite, summarize, shorten, or remove any descriptions or bullet points.
+
+Create eight capability cards.
+
+CAPABILITY 01
+
+Number:
+01
+
+Persian Title:
+شناخت هوشمند سازمان
+
+English Title:
+Organizational Intelligence
+
+Description:
+
+ایجاد شناخت جامع از ساختار و شرایط عملیاتی سازمان.
+
+Features:
+
+• شناسایی ساختار سازمانی و واحدهای مختلف
+• ثبت اطلاعات کارکنان، مهارت‌ها و مسئولیت‌ها
+• شناسایی ماشین‌آلات و تجهیزات
+• بررسی فرآیندها و زنجیره فعالیت‌ها
+• شناسایی محدودیت‌های زمانی، مالی، انسانی و فنی
+
+⸻
+
+CAPABILITY 02
+
+Number:
+02
+
+Persian Title:
+مدیریت هوشمند منابع
+
+English Title:
+Intelligent Resource Management
+
+Description:
+
+تحلیل و بهینه‌سازی نحوه استفاده از منابع سازمان.
+
+Features:
+
+• بررسی ظرفیت و میزان استفاده از تجهیزات
+• تحلیل تخصیص نیروی انسانی
+• شناسایی منابع کم‌استفاده
+• بررسی مصرف انرژی
+• پیشنهاد ترکیب مناسب منابع برای فعالیت‌ها
+
+⸻
+
+CAPABILITY 03
+
+Number:
+03
+
+Persian Title:
+برنامه‌ریزی هوشمند تولید
+
+English Title:
+AI-Based Production Planning
+
+Description:
+
+کمک به تنظیم برنامه تولید بر اساس سفارش‌ها و ظرفیت واقعی سازمان.
+
+Features:
+
+• اولویت‌بندی سفارش‌ها و پروژه‌ها
+• برنامه‌ریزی بر اساس محدودیت منابع
+• بازتخصیص تجهیزات و نیروی انسانی
+• شناسایی گلوگاه‌های تولید
+• بررسی زمان توقف و انتظار در فرآیندها
+
+⸻
+
+CAPABILITY 04
+
+Number:
+04
+
+Persian Title:
+مدیریت هوشمند اختلالات
+
+English Title:
+Disruption Management
+
+Description:
+
+تحلیل شرایط پیش‌بینی‌نشده و کمک به مدیریت پیامدهای آن‌ها.
+
+Features:
+
+• شناسایی و ثبت اختلالات عملیاتی
+• تحلیل تأثیر قطعی برق و خرابی تجهیزات
+• بررسی تأثیر کمبود نیروی انسانی
+• طراحی سناریوهای جایگزین
+• بازبرنامه‌ریزی عملیات بر اساس شرایط جدید
+
+⸻
+
+CAPABILITY 05
+
+Number:
+05
+
+Persian Title:
+تحلیل و پیش‌بینی هوشمند
+
+English Title:
+Predictive Intelligence
+
+Description:
+
+استفاده از داده‌های عملیاتی و تاریخی برای شناسایی الگوها و تحلیل شرایط آینده.
+
+Features:
+
+• تحلیل روند مصرف انرژی
+
+Alireza Amini, [30.12.2026 15:35]
+• پیش‌بینی نیاز به منابع
+• شناسایی الگوهای تکرارشونده اختلالات
+• بررسی احتمال ایجاد گلوگاه‌های عملیاتی
+• تحلیل احتمال تأخیر در تکمیل سفارش‌ها
+
+⸻
+
+CAPABILITY 06
+
+Number:
+06
+
+Persian Title:
+دستیار هوشمند مدیران
+
+English Title:
+AI Management Copilot
+
+Description:
+
+ایجاد بستری برای تعامل مدیران با اطلاعات عملیاتی سازمان از طریق زبان طبیعی.
+
+Features:
+
+• پرسش و پاسخ بر اساس داده‌های سازمان
+• دریافت گزارش‌های تحلیلی
+• بررسی وضعیت عملکرد بخش‌های مختلف
+• دریافت پیشنهادهای اجرایی
+• بررسی سناریوهای احتمالی و تصمیم‌های جایگزین
+
+⸻
+
+CAPABILITY 07
+
+Number:
+07
+
+Persian Title:
+ارزیابی عملکرد عملیاتی
+
+English Title:
+Performance Intelligence
+
+Description:
+
+اندازه‌گیری و تحلیل عملکرد بخش‌های مختلف سازمان.
+
+Features:
+
+• تعریف و پایش شاخص‌های کلیدی عملکرد (KPI)
+• بررسی عملکرد خطوط تولید و شیفت‌ها
+• مقایسه عملکرد واقعی با اهداف
+• شناسایی نقاط ضعف و فرصت‌های بهبود
+• تهیه گزارش‌های مدیریتی
+
+⸻
+
+CAPABILITY 08
+
+Number:
+08
+
+Persian Title:
+شبیه‌سازی و پشتیبانی تصمیم‌گیری
+
+English Title:
+Decision Support & Simulation
+
+Description:
+
+بررسی پیامدهای تصمیم‌های مختلف پیش از اجرای آن‌ها.
+
+Features:
+
+• شبیه‌سازی سناریوهای مختلف تولید
+• مقایسه هزینه و خروجی تصمیم‌ها
+• بررسی تأثیر تغییر شیفت‌های کاری
+• تحلیل تأثیر تغییر تعداد نیروی انسانی
+• پیشنهاد سناریوهای جایگزین با توجه به محدودیت‌ها
+
+⸻
+
+5. MAIN LAYOUT
+
+Create a sophisticated capabilities showcase.
+
+SECTION HEADER
+
+At the top of the section, display:
+
+قابلیت‌های هوشمند OPTIQ
+
+Use large, premium Persian typography.
+
+Create a strong visual hierarchy.
+
+Do not add additional marketing paragraphs that are not included in the provided content.
+
+CAPABILITY GRID
+
+Create eight capability cards.
+
+Desktop:
+Two columns with four rows.
+
+Tablet:
+Two columns with responsive card sizing.
+
+Mobile:
+One column.
+
+Each card must have sufficient space for its complete description and all five feature bullet points.
+
+Do not compress the content to make the cards artificially small.
+
+All cards must have a consistent design language.
+
+⸻
+
+6. CAPABILITY CARD DESIGN
+
+Each card should contain:
+
+1. Capability number.
+2. Custom icon.
+3. Persian title.
+4. English subtitle.
+5. Description.
+6. Five feature bullet points.
+
+VISUAL HIERARCHY
+
+Capability number:
+
+Large but subtle.
+
+Use OPTIQ Orange.
+
+Icon:
+
+Use minimalist line icons.
+
+Use Teal as the primary icon color.
+
+Persian title:
+
+Large, bold, and Warm Cream.
+
+English subtitle:
+
+Smaller typography with subtle Teal or Warm Cream styling.
+
+Description:
+
+Readable Persian typography with appropriate line height.
+
+Feature list:
+
+Use compact bullet points with small Teal indicators.
+
+Ensure all five features remain visible.
+
+Do not hide important content behind hover interactions.
+
+⸻
+
+7. CUSTOM VISUAL IDENTITY FOR EACH CAPABILITY
+
+Create a unique visual concept for each capability.
+
+Use consistent iconography and visual language.
+
+01 — ORGANIZATIONAL INTELLIGENCE
+
+Visual concept:
+
+An organizational network representing departments, employees, machines, and organizational relationships.
+
+02 — INTELLIGENT RESOURCE MANAGEMENT
+
+Visual concept:
+
+A resource allocation system representing equipment, workforce, energy, and operational capacity.
+
+03 — AI-BASED PRODUCTION PLANNING
+
+Visual concept:
+
+An industrial production planning structure with connected production stages, orders, and timelines.
+
+Give this card slightly stronger visual emphasis.
+
+04 — DISRUPTION MANAGEMENT
+
+Visual concept:
+
+An operational network responding to unexpected disruptions, with alternative pathways and recovery scenarios.
+
+Give this card slightly stronger visual emphasis.
+
+05 — PREDICTIVE INTELLIGENCE
+
+Visual concept:
+
+Historical data patterns connected to future operational scenarios.
+
+06 — AI MANAGEMENT COPILOT
+
+Visual concept:
+
+An intelligent conversational interface representing interaction between managers and organizational data.
+
+07 — PERFORMANCE INTELLIGENCE
+
+Visual concept:
+
+A structured performance analysis system with indicators, operational comparisons, and performance patterns.
+
+08 — DECISION SUPPORT & SIMULATION
+
+Visual concept:
+
+Alireza Amini, [30.12.2026 15:35]
+Multiple alternative operational scenarios connected to a decision-making structure.
+
+IMPORTANT:
+
+These visuals are conceptual illustrations.
+
+Do not present them as actual product screenshots.
+
+Do not invent performance numbers, financial results, or operational achievements.
+
+Do not imply that every capability is currently implemented and commercially available.
+
+⸻
+
+8. INTERACTION AND HOVER EFFECTS
+
+Create subtle premium interactions.
+
+When the user hovers over a capability card:
+
+• Slightly emphasize the card border.
+• Introduce a subtle Teal lighting effect.
+• Add a very small movement or elevation effect.
+• Highlight the icon.
+• Keep all text visible and readable.
+
+Avoid excessive animations.
+
+Do not make the cards look like gaming interface elements.
+
+The interaction must feel professional and enterprise-oriented.
+
+⸻
+
+9. RESPONSIVE DESIGN
+
+Optimize all eight cards for:
+
+• Large desktop screens.
+• Standard laptops.
+• Tablets.
+• Mobile phones.
+
+On desktop:
+
+Use a balanced two-column grid.
+
+On tablet:
+
+Maintain two columns when sufficient space is available.
+
+On mobile:
+
+Use a single-column layout.
+
+Ensure:
+
+• Correct RTL alignment.
+• Proper LTR display of English subtitles.
+• No horizontal overflow.
+• Consistent internal card spacing.
+• Readable bullet points.
+• Proper visual hierarchy.
+
+Do not use excessively small typography.
+
+⸻
+
+10. TYPOGRAPHY
+
+Reuse the existing Persian font from previous sections.
+
+Recommended fonts if no font has been configured:
+
+• Vazirmatn
+• Estedad
+• Peyda
+
+Use a modern English sans-serif font.
+
+Maintain consistency in:
+
+• Heading sizes.
+• Font weights.
+• Line heights.
+• Paragraph spacing.
+• English subtitle styling.
+
+All Persian content must use RTL direction.
+
+English subtitles must use LTR direction.
+
+⸻
+
+11. ANIMATIONS
+
+Use lightweight scroll-triggered entrance animations.
+
+Suggested behavior:
+
+• Capability cards appear progressively.
+• Icons receive subtle entrance effects.
+• Card borders become slightly emphasized on hover.
+• Animation timing should be consistent.
+
+Respect prefers-reduced-motion.
+
+Avoid continuous animations that consume unnecessary resources.
+
+⸻
+
+12. TECHNICAL REQUIREMENTS
+
+Before implementation:
+
+1. Inspect the existing project structure.
+2. Review all previous homepage sections.
+3. Identify existing reusable card components.
+4. Reuse existing typography and design tokens.
+5. Follow the established component architecture.
+
+During implementation:
+
+• Create a reusable CapabilityCard component.
+• Store capability content in a structured data array.
+• Avoid duplicating markup unnecessarily.
+• Use semantic HTML.
+• Maintain accessibility.
+• Optimize performance.
+• Avoid unnecessary dependencies.
+• Keep code modular and maintainable.
+
+Do not modify previous sections.
+
+Do not create additional homepage sections.
+
+Only implement Section 05.
+
+⸻
+
+13. FINAL QUALITY CHECK
+
+Before completing the implementation, verify:
+
+• All eight capabilities are present.
+• Numbering is correct from 01 to 08.
+• All Persian titles are correct.
+• All English subtitles are correct.
+• All descriptions are preserved.
+• Every capability contains exactly five feature bullet points.
+• No content has been removed.
+• The official OPTIQ color palette is respected.
+• RTL and LTR work correctly.
+• All cards are responsive.
+• No text is hidden.
+• No fabricated product screenshots or performance metrics are introduced.
+• Previous sections remain unchanged.
+
+After implementation, provide a report containing:
+
+1. Files created.
+2. Files modified.
+3. Components implemented.
+4. Any remaining issues.
