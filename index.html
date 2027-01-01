@@ -1,625 +1,527 @@
 <!doctype html>
 <html lang="fa" dir="rtl">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#081F2C">
-<title>OPTIQ | هوشمندی صنعتی</title>
-<link rel="stylesheet" href="styles.css">
-<script src="app.js" defer>
-</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#081F2C">
+    <title>OPTIQ | هوشمندی صنعتی</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer>
+    </script>
+    <script src="flow-motion.js" defer></script>
 </head>
+
 <body>
-<header class="site-header">
-<a class="wordmark" href="#home" dir="ltr" aria-label="OPTIQ Home">OPTIQ<span> / </span>
-</a>
-<nav aria-label="ناوبری اصلی">
-<a href="#intelligence">درباره OPTIQ</a>
-<a href="#method">رویکرد</a>
-<a href="#capabilities">قابلیت‌ها</a>
-</nav>
-</header>
-<main>
-<section class="hero" id="home">
-<div class="hero-copy" dir="rtl">
-<div class="eyebrow" dir="ltr">
-<i>
-</i> INDUSTRIAL INTELLIGENCE</div>
-<h1>هوشمندی در مدیریت پیچیدگی‌های عملیاتی</h1>
-<h2 class="product">
-<bdi>OPTIQ</bdi>
-<span>پلتفرم هوشمند مدیریت و بهینه‌سازی عملیات صنعتی</span>
-</h2>
-<p>ما به سازمان‌ها کمک می‌کنیم با استفاده از هوش مصنوعی، تحلیل داده‌ها و الگوریتم‌های بهینه‌سازی، منابع خود را هوشمندانه‌تر مدیریت کنند، تصمیم‌های دقیق‌تری بگیرند و در برابر اختلالات عملیاتی آمادگی بیشتری داشته باشند.</p>
-<p>از شناخت ساختار سازمان تا تحلیل عملکرد و پیشنهاد برنامه‌های عملیاتی؛ OPTIQ مسیری برای حرکت از مدیریت سنتی به تصمیم‌گیری هوشمند فراهم می‌کند.</p>
-<div class="actions">
-<a class="primary" href="#intelligence">آشنایی با OPTIQ <span aria-hidden="true">←</span>
-</a>
-<a class="secondary" href="#meeting" data-meeting>درخواست جلسه معرفی</a>
-</div>
-</div>
-<div class="hero-art" dir="ltr">
-<svg class="network" viewBox="0 0 520 520" role="img" aria-label="شبکه مفهومی هوشمندی عملیاتی OPTIQ">
-<defs>
-<radialGradient id="halo">
-<stop stop-color="#2A8796" stop-opacity=".32"/>
-<stop offset="1" stop-color="#081F2C" stop-opacity="0"/>
-</radialGradient>
-</defs>
-<circle cx="260" cy="260" r="258" fill="url(#halo)"/>
-<circle cx="260" cy="260" r="55" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<circle cx="260" cy="260" r="88" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<circle cx="260" cy="260" r="122" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<circle cx="260" cy="260" r="158" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<circle cx="260" cy="260" r="195" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<circle cx="260" cy="260" r="230" fill="none" stroke="#2A8796" stroke-opacity=".38" stroke-width="1" stroke-dasharray="3 7"/>
-<path d="M350.0 260.0L343.2 308.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="350.0" cy="260.0" r="4" fill="#F77127"/>
-<path d="M343.2 308.0L300.5 330.2" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="343.2" cy="308.0" r="2.5" fill="#2A8796"/>
-<path d="M300.5 330.2L260.0 357.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="300.5" cy="330.2" r="2.5" fill="#2A8796"/>
-<path d="M260.0 357.1L215.8 336.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="260.0" cy="357.1" r="4" fill="#2A8796"/>
-<path d="M215.8 336.6L186.2 302.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="215.8" cy="336.6" r="2.5" fill="#2A8796"/>
-<path d="M186.2 302.6L161.3 260.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="186.2" cy="302.6" r="2.5" fill="#2A8796"/>
-<path d="M161.3 260.0L189.0 219.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="161.3" cy="260.0" r="4" fill="#2A8796"/>
-<path d="M189.0 219.0L213.5 179.4" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="189.0" cy="219.0" r="2.5" fill="#F77127"/>
-<path d="M213.5 179.4L260.0 166.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="213.5" cy="179.4" r="2.5" fill="#2A8796"/>
-<path d="M260.0 166.6L300.9 189.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="260.0" cy="166.6" r="4" fill="#2A8796"/>
-<path d="M300.9 189.1L345.4 210.7" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="300.9" cy="189.1" r="2.5" fill="#2A8796"/>
-<path d="M345.4 210.7L350.0 260.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="345.4" cy="210.7" r="2.5" fill="#2A8796"/>
-<path d="M398.0 286.5L358.8 345.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="398.0" cy="286.5" r="4" fill="#F77127"/>
-<path d="M260 260L398.0 286.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M358.8 345.6L302.2 381.7" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="358.8" cy="345.6" r="2.5" fill="#2A8796"/>
-<path d="M260 260L358.8 345.6" stroke="#115269" stroke-opacity=".55"/>
-<path d="M302.2 381.7L233.3 398.9" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="302.2" cy="381.7" r="2.5" fill="#2A8796"/>
-<path d="M260 260L302.2 381.7" stroke="#115269" stroke-opacity=".55"/>
-<path d="M233.3 398.9L178.4 354.3" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="233.3" cy="398.9" r="4" fill="#2A8796"/>
-<path d="M260 260L233.3 398.9" stroke="#115269" stroke-opacity=".55"/>
-<path d="M178.4 354.3L130.8 304.8" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="178.4" cy="354.3" r="2.5" fill="#2A8796"/>
-<path d="M260 260L178.4 354.3" stroke="#115269" stroke-opacity=".55"/>
-<path d="M130.8 304.8L126.7 234.4" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="130.8" cy="304.8" r="2.5" fill="#2A8796"/>
-<path d="M260 260L130.8 304.8" stroke="#115269" stroke-opacity=".55"/>
-<path d="M126.7 234.4L165.4 178.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="126.7" cy="234.4" r="4" fill="#2A8796"/>
-<path d="M260 260L126.7 234.4" stroke="#115269" stroke-opacity=".55"/>
-<path d="M165.4 178.1L213.6 126.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="165.4" cy="178.1" r="2.5" fill="#F77127"/>
-<path d="M260 260L165.4 178.1" stroke="#115269" stroke-opacity=".55"/>
-<path d="M213.6 126.0L284.1 134.4" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="213.6" cy="126.0" r="2.5" fill="#2A8796"/>
-<path d="M260 260L213.6 126.0" stroke="#115269" stroke-opacity=".55"/>
-<path d="M284.1 134.4L346.3 160.4" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="284.1" cy="134.4" r="4" fill="#2A8796"/>
-<path d="M260 260L284.1 134.4" stroke="#115269" stroke-opacity=".55"/>
-<path d="M346.3 160.4L392.2 214.2" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="346.3" cy="160.4" r="2.5" fill="#2A8796"/>
-<path d="M260 260L346.3 160.4" stroke="#115269" stroke-opacity=".55"/>
-<path d="M392.2 214.2L398.0 286.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="392.2" cy="214.2" r="2.5" fill="#2A8796"/>
-<path d="M260 260L392.2 214.2" stroke="#115269" stroke-opacity=".55"/>
-<path d="M431.0 328.3L363.6 391.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="431.0" cy="328.3" r="4" fill="#F77127"/>
-<path d="M260 260L431.0 328.3" stroke="#115269" stroke-opacity=".55"/>
-<path d="M363.6 391.5L285.8 438.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="363.6" cy="391.5" r="2.5" fill="#2A8796"/>
-<path d="M260 260L363.6 391.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M285.8 438.6L194.0 425.3" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="285.8" cy="438.6" r="2.5" fill="#2A8796"/>
-<path d="M260 260L285.8 438.6" stroke="#115269" stroke-opacity=".55"/>
-<path d="M194.0 425.3L127.6 364.3" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="194.0" cy="425.3" r="4" fill="#2A8796"/>
-<path d="M260 260L194.0 425.3" stroke="#115269" stroke-opacity=".55"/>
-<path d="M127.6 364.3L77.0 286.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="127.6" cy="364.3" r="2.5" fill="#2A8796"/>
-<path d="M260 260L127.6 364.3" stroke="#115269" stroke-opacity=".55"/>
-<path d="M77.0 286.5L101.9 196.8" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="77.0" cy="286.5" r="2.5" fill="#2A8796"/>
-<path d="M260 260L77.0 286.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M101.9 196.8L151.4 122.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="101.9" cy="196.8" r="4" fill="#2A8796"/>
-<path d="M260 260L101.9 196.8" stroke="#115269" stroke-opacity=".55"/>
-<path d="M151.4 122.1L233.9 79.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="151.4" cy="122.1" r="2.5" fill="#F77127"/>
-<path d="M260 260L151.4 122.1" stroke="#115269" stroke-opacity=".55"/>
-<path d="M233.9 79.5L321.9 104.9" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="233.9" cy="79.5" r="2.5" fill="#2A8796"/>
-<path d="M260 260L233.9 79.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M321.9 104.9L403.6 146.8" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="321.9" cy="104.9" r="4" fill="#2A8796"/>
-<path d="M260 260L321.9 104.9" stroke="#115269" stroke-opacity=".55"/>
-<path d="M403.6 146.8L433.1 235.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="403.6" cy="146.8" r="2.5" fill="#2A8796"/>
-<path d="M260 260L403.6 146.8" stroke="#115269" stroke-opacity=".55"/>
-<path d="M433.1 235.0L431.0 328.3" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="433.1" cy="235.0" r="2.5" fill="#2A8796"/>
-<path d="M260 260L433.1 235.0" stroke="#115269" stroke-opacity=".55"/>
-<path d="M445.4 378.9L357.4 448.4" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="445.4" cy="378.9" r="4" fill="#F77127"/>
-<path d="M260 260L445.4 378.9" stroke="#115269" stroke-opacity=".55"/>
-<path d="M357.4 448.4L249.4 487.7" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="357.4" cy="448.4" r="2.5" fill="#2A8796"/>
-<path d="M260 260L357.4 448.4" stroke="#115269" stroke-opacity=".55"/>
-<path d="M249.4 487.7L145.2 439.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="249.4" cy="487.7" r="2.5" fill="#2A8796"/>
-<path d="M260 260L249.4 487.7" stroke="#115269" stroke-opacity=".55"/>
-<path d="M145.2 439.1L65.2 360.7" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="145.2" cy="439.1" r="4" fill="#2A8796"/>
-<path d="M260 260L145.2 439.1" stroke="#115269" stroke-opacity=".55"/>
-<path d="M65.2 360.7L35.4 249.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="65.2" cy="360.7" r="2.5" fill="#2A8796"/>
-<path d="M260 260L65.2 360.7" stroke="#115269" stroke-opacity=".55"/>
-<path d="M35.4 249.6L83.1 146.6" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="35.4" cy="249.6" r="2.5" fill="#2A8796"/>
-<path d="M260 260L35.4 249.6" stroke="#115269" stroke-opacity=".55"/>
-<path d="M83.1 146.6L156.1 59.0" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="83.1" cy="146.6" r="4" fill="#2A8796"/>
-<path d="M260 260L83.1 146.6" stroke="#115269" stroke-opacity=".55"/>
-<path d="M156.1 59.0L270.1 43.1" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="156.1" cy="59.0" r="2.5" fill="#F77127"/>
-<path d="M260 260L156.1 59.0" stroke="#115269" stroke-opacity=".55"/>
-<path d="M270.1 43.1L375.7 79.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="270.1" cy="43.1" r="2.5" fill="#2A8796"/>
-<path d="M260 260L270.1 43.1" stroke="#115269" stroke-opacity=".55"/>
-<path d="M375.7 79.5L462.2 155.5" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="375.7" cy="79.5" r="4" fill="#2A8796"/>
-<path d="M260 260L375.7 79.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M462.2 155.5L470.7 269.8" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="462.2" cy="155.5" r="2.5" fill="#2A8796"/>
-<path d="M260 260L462.2 155.5" stroke="#115269" stroke-opacity=".55"/>
-<path d="M470.7 269.8L445.4 378.9" stroke="#2A8796" stroke-opacity=".65" fill="none"/>
-<circle cx="470.7" cy="269.8" r="2.5" fill="#2A8796"/>
-<path d="M260 260L470.7 269.8" stroke="#115269" stroke-opacity=".55"/>
-<path d="M260 203l50 29v56l-50 29-50-29v-56z" fill="#115269" stroke="#2A8796" stroke-width="2"/>
-<text x="260" y="269" text-anchor="middle" fill="#F8F0DB" font-family="Arial,sans-serif" font-weight="700" font-size="24">OPTIQ</text>
-</svg>
-<div class="slogan">Think Smarter. Operate Better.</div>
-</div>
-</section>
-<section id="intelligence" class="section" dir="rtl">
-<div class="section-head">
-<span class="index" dir="ltr">02 / INTELLIGENCE</span>
-<h2>فراتر از یک سیستم گزارش‌گیری</h2>
-</div>
-<div class="split">
-<div>
-<p>سازمان‌های تولیدی هر روز با حجم گسترده‌ای از اطلاعات، منابع، محدودیت‌ها و تصمیم‌های عملیاتی روبه‌رو هستند.</p>
-<p>اطلاعات مربوط به نیروی انسانی، تجهیزات، ظرفیت تولید، سفارش‌ها، مصرف انرژی و فرآیندهای سازمانی معمولاً در بخش‌ها و سیستم‌های مختلف پراکنده‌اند.</p>
-<p>این پراکندگی، دید جامع مدیران نسبت به وضعیت واقعی سازمان را دشوار می‌کند.</p>
-</div>
-<div class="flow" dir="ltr">
-<div class="flow-input">
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="17" y="5" width="14" height="10" rx="2"/>
-<path d="M24 15v8M8 30v-7h32v7"/>
-<rect x="2" y="30" width="12" height="10" rx="2"/>
-<rect x="18" y="30" width="12" height="10" rx="2"/>
-<rect x="34" y="30" width="12" height="10" rx="2"/>
-</svg>
-<span>Human Resources</span>
-</div>
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5"/>
-<circle cx="7" cy="10" r="3"/>
-<circle cx="7" cy="22" r="3"/>
-<circle cx="7" cy="34" r="3"/>
-</svg>
-<span>Industrial Equipment</span>
-</div>
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z"/>
-<circle cx="24" cy="24" r="5"/>
-</svg>
-<span>Production Capacity</span>
-</div>
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10"/>
-<circle cx="6" cy="24" r="4"/>
-<circle cx="41" cy="11" r="4"/>
-<circle cx="41" cy="37" r="4"/>
-</svg>
-<span>Orders</span>
-</div>
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<circle cx="24" cy="14" r="8"/>
-<path d="M8 42v-4a16 16 0 0 1 32 0v4"/>
-</svg>
-<span>Energy Consumption</span>
-</div>
-<div class="node">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6"/>
-</svg>
-<span>Organizational Processes</span>
-</div>
-</div>
-<div class="core">OPTIQ</div>
-<div class="flow-output">
-<i>
-</i>
-<i>
-</i>
-<i>
-</i>
-<small>Decision intelligence</small>
-</div>
-</div>
-</div>
-<div class="reading">
-<p>OPTIQ با هدف پاسخ به همین چالش طراحی شده است.</p>
-<p>OPTIQ یک پلتفرم هوشمند مبتنی بر هوش مصنوعی (Artificial Intelligence) و الگوریتم‌های بهینه‌سازی (Optimization Algorithms) است که با شناخت ساختار و شرایط واقعی هر سازمان، داده‌های عملیاتی را به اطلاعات قابل تحلیل و پیشنهادهای تصمیم‌سازی تبدیل می‌کند.</p>
-<p>هدف ما صرفاً نمایش اطلاعات نیست؛ بلکه ایجاد ارتباط میان داده‌ها، منابع، محدودیت‌ها و اهداف سازمان برای کمک به تصمیم‌گیری بهتر است.</p>
-<p>OPTIQ به سازمان کمک می‌کند وضعیت موجود را بهتر بشناسد، آینده عملیاتی را تحلیل کند و برای شرایط مختلف، تصمیم‌های آگاهانه‌تری بگیرد.</p>
-</div>
-</section>
-<section class="section" dir="rtl" id="challenges">
-<div class="section-head">
-<span class="index" dir="ltr">03 / CHALLENGES</span>
-<h2>مدیریت عملیات در دنیای پیچیده امروز</h2>
-</div>
-<div class="intro">
-<p>مدیریت یک مجموعه تولیدی فقط به معنای کنترل خطوط تولید نیست.</p>
-<p>مدیران باید به‌صورت هم‌زمان ظرفیت تولید، نیروی انسانی، تجهیزات، سفارش‌ها، زمان، انرژی و محدودیت‌های مختلف را مدیریت کنند.</p>
-<p>در چنین محیطی، حتی یک اختلال کوچک می‌تواند برنامه‌های عملیاتی را تحت تأثیر قرار دهد.</p>
-</div>
-<h3>چالش‌هایی که سازمان‌ها با آن مواجه‌اند:</h3>
-<div class="challenge-grid">
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="17" y="5" width="14" height="10" rx="2"/>
-<path d="M24 15v8M8 30v-7h32v7"/>
-<rect x="2" y="30" width="12" height="10" rx="2"/>
-<rect x="18" y="30" width="12" height="10" rx="2"/>
-<rect x="34" y="30" width="12" height="10" rx="2"/>
-</svg>
-<span class="number">01</span>
-</div>
-<h3>پراکندگی اطلاعات</h3>
-<p>اطلاعات حیاتی سازمان در واحدها و سیستم‌های مختلف قرار دارد و ایجاد یک تصویر جامع از وضعیت عملیات دشوار است.</p>
-</article>
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5"/>
-<circle cx="7" cy="10" r="3"/>
-<circle cx="7" cy="22" r="3"/>
-<circle cx="7" cy="34" r="3"/>
-</svg>
-<span class="number">02</span>
-</div>
-<h3>تخصیص غیربهینه منابع</h3>
-<p>عدم شناخت دقیق ظرفیت واقعی منابع می‌تواند باعث اتلاف زمان، انرژی، نیروی انسانی و تجهیزات شود.</p>
-</article>
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z"/>
-<circle cx="24" cy="24" r="5"/>
-</svg>
-<span class="number">03</span>
-</div>
-<h3>اختلالات پیش‌بینی‌نشده</h3>
-<p>قطعی برق، خرابی تجهیزات، کمبود نیروی انسانی و تغییرات سفارش‌ها می‌توانند برنامه‌های عملیاتی را مختل کنند.</p>
-</article>
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10"/>
-<circle cx="6" cy="24" r="4"/>
-<circle cx="41" cy="11" r="4"/>
-<circle cx="41" cy="37" r="4"/>
-</svg>
-<span class="number">04</span>
-</div>
-<h3>پیچیدگی برنامه‌ریزی تولید</h3>
-<p>هماهنگ‌کردن سفارش‌ها، ظرفیت خطوط تولید، منابع موجود و محدودیت‌های زمانی، تصمیم‌گیری را پیچیده می‌کند.</p>
-</article>
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<circle cx="24" cy="14" r="8"/>
-<path d="M8 42v-4a16 16 0 0 1 32 0v4"/>
-</svg>
-<span class="number">05</span>
-</div>
-<h3>وابستگی به تصمیم‌های فردی</h3>
-<p>در بسیاری از سازمان‌ها، بخش مهمی از تصمیم‌های عملیاتی به تجربه شخصی مدیران وابسته است و اطلاعات تحلیلی کافی در دسترس نیست.</p>
-</article>
-<article class="card">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6"/>
-</svg>
-<span class="number">06</span>
-</div>
-<h3>نبود دید یکپارچه از عملکرد</h3>
-<p>بدون شاخص‌های مشخص و اطلاعات یکپارچه، شناسایی نقاط ضعف و فرصت‌های بهبود دشوار خواهد بود.</p>
-</article>
-</div>
-<div class="statement">
-<h3>مسئله فقط کمبود اطلاعات نیست؛ مسئله، تبدیل اطلاعات به <strong>تصمیم درست</strong> است.</h3>
-<p>OPTIQ برای پاسخ به همین نیاز شکل گرفته است.</p>
-</div>
-</section>
-<section class="section" dir="rtl" id="method">
-<div class="section-head">
-<span class="index" dir="ltr">04 / METHODOLOGY</span>
-<h2>از داده‌های پراکنده تا تصمیم‌های هوشمند</h2>
-</div>
-<div class="intro">
-<p>OPTIQ با ایجاد یک لایه هوشمند تصمیم‌سازی، تلاش می‌کند ارتباط میان بخش‌های مختلف عملیات سازمان را برقرار کند.</p>
-<p>این پلتفرم با شناخت ساختار سازمان، منابع در دسترس، ظرفیت‌ها، محدودیت‌ها و اهداف عملیاتی، امکان تحلیل جامع‌تر شرایط و ارائه پیشنهادهای بهینه را فراهم می‌کند.</p>
-</div>
-<h3>رویکرد OPTIQ در چهار مرحله:</h3>
-<div class="steps">
-<article class="card step">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="17" y="5" width="14" height="10" rx="2"/>
-<path d="M24 15v8M8 30v-7h32v7"/>
-<rect x="2" y="30" width="12" height="10" rx="2"/>
-<rect x="18" y="30" width="12" height="10" rx="2"/>
-<rect x="34" y="30" width="12" height="10" rx="2"/>
-</svg>
-<span class="number">01</span>
-</div>
-<h3>شناخت سازمان</h3>
-<span class="english" dir="ltr">Organizational Understanding</span>
-<p>شناخت ساختار سازمانی، واحدهای مختلف، منابع انسانی، تجهیزات، ظرفیت‌ها، فرآیندها و محدودیت‌های عملیاتی.</p>
-</article>
-<article class="card step">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5"/>
-<circle cx="7" cy="10" r="3"/>
-<circle cx="7" cy="22" r="3"/>
-<circle cx="7" cy="34" r="3"/>
-</svg>
-<span class="number">02</span>
-</div>
-<h3>یکپارچه‌سازی و تحلیل داده</h3>
-<span class="english" dir="ltr">Data Integration &amp; Analysis</span>
-<p>جمع‌آوری و یکپارچه‌سازی اطلاعات عملیاتی و تحلیل ارتباط میان داده‌های مختلف سازمان.</p>
-</article>
-<article class="card step">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z"/>
-<circle cx="24" cy="24" r="5"/>
-</svg>
-<span class="number">03</span>
-</div>
-<h3>هوشمندسازی و بهینه‌سازی</h3>
-<span class="english" dir="ltr">Intelligence &amp; Optimization</span>
-<p>استفاده از هوش مصنوعی و الگوریتم‌های بهینه‌سازی برای تحلیل شرایط، شناسایی فرصت‌ها و بررسی سناریوهای عملیاتی.</p>
-</article>
-<article class="card step">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10"/>
-<circle cx="6" cy="24" r="4"/>
-<circle cx="41" cy="11" r="4"/>
-<circle cx="41" cy="37" r="4"/>
-</svg>
-<span class="number">04</span>
-</div>
-<h3>پشتیبانی از تصمیم‌گیری</h3>
-<span class="english" dir="ltr">Decision Support</span>
-<p>ارائه پیشنهادهای مدیریتی، برنامه‌های جایگزین و اطلاعات تحلیلی برای کمک به تصمیم‌گیری دقیق‌تر و سریع‌تر.</p>
-</article>
-</div>
-<div class="statement">
-<h3>هر سازمان متفاوت است؛ راهکار هوشمند آن نیز باید متناسب با همان سازمان طراحی شود.</h3>
-</div>
-</section>
-<section class="section" dir="rtl" id="capabilities">
-<div class="section-head">
-<span class="index" dir="ltr">05 / CAPABILITIES</span>
-<h2>قابلیت‌های هوشمند <bdi>OPTIQ</bdi>
-</h2>
-</div>
-<div class="cap-grid">
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<rect x="17" y="5" width="14" height="10" rx="2"/>
-<path d="M24 15v8M8 30v-7h32v7"/>
-<rect x="2" y="30" width="12" height="10" rx="2"/>
-<rect x="18" y="30" width="12" height="10" rx="2"/>
-<rect x="34" y="30" width="12" height="10" rx="2"/>
-</svg>
-<span class="number">01</span>
-</div>
-<h3>شناخت هوشمند سازمان</h3>
-<span class="english" dir="ltr">Organizational Intelligence</span>
-<p>ایجاد شناخت جامع از ساختار و شرایط عملیاتی سازمان.</p>
-<ul>
-<li>شناسایی ساختار سازمانی و واحدهای مختلف</li>
-<li>ثبت اطلاعات کارکنان، مهارت‌ها و مسئولیت‌ها</li>
-<li>شناسایی ماشین‌آلات و تجهیزات</li>
-<li>بررسی فرآیندها و زنجیره فعالیت‌ها</li>
-<li>شناسایی محدودیت‌های زمانی، مالی، انسانی و فنی</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5"/>
-<circle cx="7" cy="10" r="3"/>
-<circle cx="7" cy="22" r="3"/>
-<circle cx="7" cy="34" r="3"/>
-</svg>
-<span class="number">02</span>
-</div>
-<h3>مدیریت هوشمند منابع</h3>
-<span class="english" dir="ltr">Intelligent Resource Management</span>
-<p>تحلیل و بهینه‌سازی نحوه استفاده از منابع سازمان.</p>
-<ul>
-<li>بررسی ظرفیت و میزان استفاده از تجهیزات</li>
-<li>تحلیل تخصیص نیروی انسانی</li>
-<li>شناسایی منابع کم‌استفاده</li>
-<li>بررسی مصرف انرژی</li>
-<li>پیشنهاد ترکیب مناسب منابع برای فعالیت‌ها</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z"/>
-<circle cx="24" cy="24" r="5"/>
-</svg>
-<span class="number">03</span>
-</div>
-<h3>برنامه‌ریزی هوشمند تولید</h3>
-<span class="english" dir="ltr">AI-Based Production Planning</span>
-<p>کمک به تنظیم برنامه تولید بر اساس سفارش‌ها و ظرفیت واقعی سازمان.</p>
-<ul>
-<li>اولویت‌بندی سفارش‌ها و پروژه‌ها</li>
-<li>برنامه‌ریزی بر اساس محدودیت منابع</li>
-<li>بازتخصیص تجهیزات و نیروی انسانی</li>
-<li>شناسایی گلوگاه‌های تولید</li>
-<li>بررسی زمان توقف و انتظار در فرآیندها</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10"/>
-<circle cx="6" cy="24" r="4"/>
-<circle cx="41" cy="11" r="4"/>
-<circle cx="41" cy="37" r="4"/>
-</svg>
-<span class="number">04</span>
-</div>
-<h3>مدیریت هوشمند اختلالات</h3>
-<span class="english" dir="ltr">Disruption Management</span>
-<p>تحلیل شرایط پیش‌بینی‌نشده و کمک به مدیریت پیامدهای آن‌ها.</p>
-<ul>
-<li>شناسایی و ثبت اختلالات عملیاتی</li>
-<li>تحلیل تأثیر قطعی برق و خرابی تجهیزات</li>
-<li>بررسی تأثیر کمبود نیروی انسانی</li>
-<li>طراحی سناریوهای جایگزین</li>
-<li>بازبرنامه‌ریزی عملیات بر اساس شرایط جدید</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 36l10-12 9 5 9-16 10-7M33 6h10v10"/>
-</svg>
-<span class="number">05</span>
-</div>
-<h3>تحلیل و پیش‌بینی هوشمند</h3>
-<span class="english" dir="ltr">Predictive Intelligence</span>
-<p>استفاده از داده‌های عملیاتی و تاریخی برای شناسایی الگوها و تحلیل شرایط آینده.</p>
-<ul>
-<li>تحلیل روند مصرف انرژی</li>
-<li>پیش‌بینی نیاز به منابع</li>
-<li>شناسایی الگوهای تکرارشونده اختلالات</li>
-<li>بررسی احتمال ایجاد گلوگاه‌های عملیاتی</li>
-<li>تحلیل احتمال تأخیر در تکمیل سفارش‌ها</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<circle cx="24" cy="14" r="8"/>
-<path d="M8 42v-4a16 16 0 0 1 32 0v4"/>
-</svg>
-<span class="number">06</span>
-</div>
-<h3>دستیار هوشمند مدیران</h3>
-<span class="english" dir="ltr">AI Management Copilot</span>
-<p>ایجاد بستری برای تعامل مدیران با اطلاعات عملیاتی سازمان از طریق زبان طبیعی.</p>
-<ul>
-<li>پرسش و پاسخ بر اساس داده‌های سازمان</li>
-<li>دریافت گزارش‌های تحلیلی</li>
-<li>بررسی وضعیت عملکرد بخش‌های مختلف</li>
-<li>دریافت پیشنهادهای اجرایی</li>
-<li>بررسی سناریوهای احتمالی و تصمیم‌های جایگزین</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6"/>
-</svg>
-<span class="number">07</span>
-</div>
-<h3>ارزیابی عملکرد عملیاتی</h3>
-<span class="english" dir="ltr">Performance Intelligence</span>
-<p>اندازه‌گیری و تحلیل عملکرد بخش‌های مختلف سازمان.</p>
-<ul>
-<li>تعریف و پایش شاخص‌های کلیدی عملکرد (KPI)</li>
-<li>بررسی عملکرد خطوط تولید و شیفت‌ها</li>
-<li>مقایسه عملکرد واقعی با اهداف</li>
-<li>شناسایی نقاط ضعف و فرصت‌های بهبود</li>
-<li>تهیه گزارش‌های مدیریتی</li>
-</ul>
-</article>
-<article class="card capability">
-<div class="card-top">
-<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 24h12l9-13h16M17 24l9 13h16"/>
-<circle cx="5" cy="24" r="3"/>
-<circle cx="42" cy="11" r="3"/>
-<circle cx="42" cy="37" r="3"/>
-</svg>
-<span class="number">08</span>
-</div>
-<h3>شبیه‌سازی و پشتیبانی تصمیم‌گیری</h3>
-<span class="english" dir="ltr">Decision Support &amp; Simulation</span>
-<p>بررسی پیامدهای تصمیم‌های مختلف پیش از اجرای آن‌ها.</p>
-<ul>
-<li>شبیه‌سازی سناریوهای مختلف تولید</li>
-<li>مقایسه هزینه و خروجی تصمیم‌ها</li>
-<li>بررسی تأثیر تغییر شیفت‌های کاری</li>
-<li>تحلیل تأثیر تغییر تعداد نیروی انسانی</li>
-<li>پیشنهاد سناریوهای جایگزین با توجه به محدودیت‌ها</li>
-</ul>
-</article>
-</div>
-</section>
-</main>
-<dialog id="meeting" dir="rtl">
-<form id="meeting-form">
-<h2>درخواست جلسه معرفی</h2>
-<label>نام شما<input name="name" required autocomplete="name">
-</label>
-<label>توضیحات<textarea name="message" rows="4" required>
+    <header class="site-header">
+        <a class="wordmark" href="#home" dir="ltr" aria-label="OPTIQ Home"><img src="images/optiq_team.png" alt=""
+                width="207" height="48">
+        </a>
+        <nav aria-label="ناوبری اصلی">
+            <a href="#intelligence">درباره OPTIQ</a>
+            <a href="#method">رویکرد</a>
+            <a href="#capabilities">قابلیت‌ها</a>
+        </nav>
+    </header>
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy" dir="rtl">
+                <div class="eyebrow" dir="ltr">
+                    <i>
+                    </i> هوشمندی صنعتی
+                </div>
+                <h1>هوشمندی در مدیریت پیچیدگی‌های عملیاتی</h1>
+                <h2 class="product">
+                    <span>پلتفرم هوشمند مدیریت و بهینه‌سازی عملیات صنعتی</span>
+                </h2>
+                <p>ما به سازمان‌ها کمک می‌کنیم با استفاده از هوش مصنوعی، تحلیل داده‌ها و الگوریتم‌های بهینه‌سازی، منابع
+                    خود را هوشمندانه‌تر مدیریت کنند، تصمیم‌های دقیق‌تری بگیرند و در برابر اختلالات عملیاتی آمادگی بیشتری
+                    داشته باشند.</p>
+                <p>از شناخت ساختار سازمان تا تحلیل عملکرد و پیشنهاد برنامه‌های عملیاتی؛ OPTIQ مسیری برای حرکت از مدیریت
+                    سنتی به تصمیم‌گیری هوشمند فراهم می‌کند.</p>
+                <div class="actions">
+                    <a class="primary" href="#intelligence">آشنایی با OPTIQ <span aria-hidden="true">←</span>
+                    </a>
+                    <a class="secondary" href="#meeting" data-meeting>درخواست جلسه معرفی</a>
+                </div>
+            </div>
+            <div class="hero-art" dir="ltr">
+                <img class="q-mark" src="images/optiq_logo.png" alt="نشان Q لوگوی OPTIQ" width="240" height="240">
+
+            </div>
+        </section>
+        <section id="intelligence" class="section" dir="rtl">
+            <div class="section-head">
+                <span class="index" dir="ltr">۰۲ / هوشمندی</span>
+                <h2>فراتر از یک سیستم گزارش‌گیری</h2>
+            </div>
+            <div class="split">
+                <div>
+                    <p>سازمان‌های تولیدی هر روز با حجم گسترده‌ای از اطلاعات، منابع، محدودیت‌ها و تصمیم‌های عملیاتی
+                        روبه‌رو هستند.</p>
+                    <p>اطلاعات مربوط به نیروی انسانی، تجهیزات، ظرفیت تولید، سفارش‌ها، مصرف انرژی و فرآیندهای سازمانی
+                        معمولاً در بخش‌ها و سیستم‌های مختلف پراکنده‌اند.</p>
+                    <p>این پراکندگی، دید جامع مدیران نسبت به وضعیت واقعی سازمان را دشوار می‌کند.</p>
+                </div>
+                <div class="flow" dir="rtl">
+                    <div class="flow-input">
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <rect x="17" y="5" width="14" height="10" rx="2" />
+                                <path d="M24 15v8M8 30v-7h32v7" />
+                                <rect x="2" y="30" width="12" height="10" rx="2" />
+                                <rect x="18" y="30" width="12" height="10" rx="2" />
+                                <rect x="34" y="30" width="12" height="10" rx="2" />
+                            </svg>
+                            <span>منابع انسانی</span>
+                        </div>
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5" />
+                                <circle cx="7" cy="10" r="3" />
+                                <circle cx="7" cy="22" r="3" />
+                                <circle cx="7" cy="34" r="3" />
+                            </svg>
+                            <span>تجهیزات صنعتی</span>
+                        </div>
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z" />
+                                <circle cx="24" cy="24" r="5" />
+                            </svg>
+                            <span>ظرفیت تولید</span>
+                        </div>
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10" />
+                                <circle cx="6" cy="24" r="4" />
+                                <circle cx="41" cy="11" r="4" />
+                                <circle cx="41" cy="37" r="4" />
+                            </svg>
+                            <span>سفارش‌ها</span>
+                        </div>
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <circle cx="24" cy="14" r="8" />
+                                <path d="M8 42v-4a16 16 0 0 1 32 0v4" />
+                            </svg>
+                            <span>مصرف انرژی</span>
+                        </div>
+                        <div class="node">
+                            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                                stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                <path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6" />
+                            </svg>
+                            <span>فرآیندهای سازمانی</span>
+                        </div>
+                    </div>
+                    <div class="core" dir="ltr"><img class="core-logo" src="images/optiq_logo.png" alt="OPTIQ"></div>
+                    <div class="flow-output">
+                        <i>
+                        </i>
+                        <i>
+                        </i>
+                        <i>
+                        </i>
+                        <small>هوشمندی تصمیم‌گیری</small>
+                    </div>
+                </div>
+            </div>
+            <div class="reading">
+                <p>OPTIQ با هدف پاسخ به همین چالش طراحی شده است.</p>
+                <p>OPTIQ یک پلتفرم هوشمند مبتنی بر هوش مصنوعی (Artificial Intelligence) و الگوریتم‌های بهینه‌سازی
+                    (Optimization Algorithms) است که با شناخت ساختار و شرایط واقعی هر سازمان، داده‌های عملیاتی را به
+                    اطلاعات قابل تحلیل و پیشنهادهای تصمیم‌سازی تبدیل می‌کند.</p>
+                <p>هدف ما صرفاً نمایش اطلاعات نیست؛ بلکه ایجاد ارتباط میان داده‌ها، منابع، محدودیت‌ها و اهداف سازمان
+                    برای کمک به تصمیم‌گیری بهتر است.</p>
+                <p>OPTIQ به سازمان کمک می‌کند وضعیت موجود را بهتر بشناسد، آینده عملیاتی را تحلیل کند و برای شرایط مختلف،
+                    تصمیم‌های آگاهانه‌تری بگیرد.</p>
+            </div>
+        </section>
+        <section class="section" dir="rtl" id="challenges">
+            <div class="section-head">
+                <span class="index" dir="ltr">۰۳ / چالش‌ها</span>
+                <h2>مدیریت عملیات در دنیای پیچیده امروز</h2>
+            </div>
+            <div class="intro">
+                <p>مدیریت یک مجموعه تولیدی فقط به معنای کنترل خطوط تولید نیست.</p>
+                <p>مدیران باید به‌صورت هم‌زمان ظرفیت تولید، نیروی انسانی، تجهیزات، سفارش‌ها، زمان، انرژی و محدودیت‌های
+                    مختلف را مدیریت کنند.</p>
+                <p>در چنین محیطی، حتی یک اختلال کوچک می‌تواند برنامه‌های عملیاتی را تحت تأثیر قرار دهد.</p>
+            </div>
+            <h3>چالش‌هایی که سازمان‌ها با آن مواجه‌اند:</h3>
+            <div class="challenge-grid">
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="17" y="5" width="14" height="10" rx="2" />
+                            <path d="M24 15v8M8 30v-7h32v7" />
+                            <rect x="2" y="30" width="12" height="10" rx="2" />
+                            <rect x="18" y="30" width="12" height="10" rx="2" />
+                            <rect x="34" y="30" width="12" height="10" rx="2" />
+                        </svg>
+                        <span class="number">01</span>
+                    </div>
+                    <h3>پراکندگی اطلاعات</h3>
+                    <p>اطلاعات حیاتی سازمان در واحدها و سیستم‌های مختلف قرار دارد و ایجاد یک تصویر جامع از وضعیت عملیات
+                        دشوار است.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5" />
+                            <circle cx="7" cy="10" r="3" />
+                            <circle cx="7" cy="22" r="3" />
+                            <circle cx="7" cy="34" r="3" />
+                        </svg>
+                        <span class="number">02</span>
+                    </div>
+                    <h3>تخصیص غیربهینه منابع</h3>
+                    <p>عدم شناخت دقیق ظرفیت واقعی منابع می‌تواند باعث اتلاف زمان، انرژی، نیروی انسانی و تجهیزات شود.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z" />
+                            <circle cx="24" cy="24" r="5" />
+                        </svg>
+                        <span class="number">03</span>
+                    </div>
+                    <h3>اختلالات پیش‌بینی‌نشده</h3>
+                    <p>قطعی برق، خرابی تجهیزات، کمبود نیروی انسانی و تغییرات سفارش‌ها می‌توانند برنامه‌های عملیاتی را
+                        مختل کنند.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10" />
+                            <circle cx="6" cy="24" r="4" />
+                            <circle cx="41" cy="11" r="4" />
+                            <circle cx="41" cy="37" r="4" />
+                        </svg>
+                        <span class="number">04</span>
+                    </div>
+                    <h3>پیچیدگی برنامه‌ریزی تولید</h3>
+                    <p>هماهنگ‌کردن سفارش‌ها، ظرفیت خطوط تولید، منابع موجود و محدودیت‌های زمانی، تصمیم‌گیری را پیچیده
+                        می‌کند.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="24" cy="14" r="8" />
+                            <path d="M8 42v-4a16 16 0 0 1 32 0v4" />
+                        </svg>
+                        <span class="number">05</span>
+                    </div>
+                    <h3>وابستگی به تصمیم‌های فردی</h3>
+                    <p>در بسیاری از سازمان‌ها، بخش مهمی از تصمیم‌های عملیاتی به تجربه شخصی مدیران وابسته است و اطلاعات
+                        تحلیلی کافی در دسترس نیست.</p>
+                </article>
+                <article class="card">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6" />
+                        </svg>
+                        <span class="number">06</span>
+                    </div>
+                    <h3>نبود دید یکپارچه از عملکرد</h3>
+                    <p>بدون شاخص‌های مشخص و اطلاعات یکپارچه، شناسایی نقاط ضعف و فرصت‌های بهبود دشوار خواهد بود.</p>
+                </article>
+            </div>
+            <div class="statement">
+                <h3>مسئله فقط کمبود اطلاعات نیست؛ مسئله، تبدیل اطلاعات به <strong>تصمیم درست</strong> است.</h3>
+                <p>OPTIQ برای پاسخ به همین نیاز شکل گرفته است.</p>
+            </div>
+        </section>
+        <section class="section" dir="rtl" id="method">
+            <div class="section-head">
+                <span class="index" dir="ltr">۰۴ / رویکرد</span>
+                <h2>از داده‌های پراکنده تا تصمیم‌های هوشمند</h2>
+            </div>
+            <div class="intro">
+                <p>OPTIQ با ایجاد یک لایه هوشمند تصمیم‌سازی، تلاش می‌کند ارتباط میان بخش‌های مختلف عملیات سازمان را
+                    برقرار کند.</p>
+                <p>این پلتفرم با شناخت ساختار سازمان، منابع در دسترس، ظرفیت‌ها، محدودیت‌ها و اهداف عملیاتی، امکان تحلیل
+                    جامع‌تر شرایط و ارائه پیشنهادهای بهینه را فراهم می‌کند.</p>
+            </div>
+            <h3>رویکرد OPTIQ در چهار مرحله:</h3>
+            <div class="steps">
+                <article class="card step">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="17" y="5" width="14" height="10" rx="2" />
+                            <path d="M24 15v8M8 30v-7h32v7" />
+                            <rect x="2" y="30" width="12" height="10" rx="2" />
+                            <rect x="18" y="30" width="12" height="10" rx="2" />
+                            <rect x="34" y="30" width="12" height="10" rx="2" />
+                        </svg>
+                        <span class="number">01</span>
+                    </div>
+                    <h3>شناخت سازمان</h3>
+                    <span class="english" dir="rtl">شناخت سازمانی</span>
+                    <p>شناخت ساختار سازمانی، واحدهای مختلف، منابع انسانی، تجهیزات، ظرفیت‌ها، فرآیندها و محدودیت‌های
+                        عملیاتی.</p>
+                </article>
+                <article class="card step">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5" />
+                            <circle cx="7" cy="10" r="3" />
+                            <circle cx="7" cy="22" r="3" />
+                            <circle cx="7" cy="34" r="3" />
+                        </svg>
+                        <span class="number">02</span>
+                    </div>
+                    <h3>یکپارچه‌سازی و تحلیل داده</h3>
+                    <span class="english" dir="rtl">یکپارچه‌سازی و تحلیل داده</span>
+                    <p>جمع‌آوری و یکپارچه‌سازی اطلاعات عملیاتی و تحلیل ارتباط میان داده‌های مختلف سازمان.</p>
+                </article>
+                <article class="card step">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z" />
+                            <circle cx="24" cy="24" r="5" />
+                        </svg>
+                        <span class="number">03</span>
+                    </div>
+                    <h3>هوشمندسازی و بهینه‌سازی</h3>
+                    <span class="english" dir="rtl">هوشمندسازی و بهینه‌سازی</span>
+                    <p>استفاده از هوش مصنوعی و الگوریتم‌های بهینه‌سازی برای تحلیل شرایط، شناسایی فرصت‌ها و بررسی
+                        سناریوهای عملیاتی.</p>
+                </article>
+                <article class="card step">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10" />
+                            <circle cx="6" cy="24" r="4" />
+                            <circle cx="41" cy="11" r="4" />
+                            <circle cx="41" cy="37" r="4" />
+                        </svg>
+                        <span class="number">04</span>
+                    </div>
+                    <h3>پشتیبانی از تصمیم‌گیری</h3>
+                    <span class="english" dir="rtl">پشتیبانی از تصمیم‌گیری</span>
+                    <p>ارائه پیشنهادهای مدیریتی، برنامه‌های جایگزین و اطلاعات تحلیلی برای کمک به تصمیم‌گیری دقیق‌تر و
+                        سریع‌تر.</p>
+                </article>
+            </div>
+            <div class="statement">
+                <h3>هر سازمان متفاوت است؛ راهکار هوشمند آن نیز باید متناسب با همان سازمان طراحی شود.</h3>
+            </div>
+        </section>
+        <section class="section" dir="rtl" id="capabilities">
+            <div class="section-head">
+                <span class="index" dir="ltr">۰۵ / قابلیت‌ها</span>
+                <h2>قابلیت‌های هوشمند </h2>
+            </div>
+            <div class="cap-grid">
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="17" y="5" width="14" height="10" rx="2" />
+                            <path d="M24 15v8M8 30v-7h32v7" />
+                            <rect x="2" y="30" width="12" height="10" rx="2" />
+                            <rect x="18" y="30" width="12" height="10" rx="2" />
+                            <rect x="34" y="30" width="12" height="10" rx="2" />
+                        </svg>
+                        <span class="number">01</span>
+                    </div>
+                    <h3>شناخت هوشمند سازمان</h3>
+                    <span class="english" dir="rtl">شناخت هوشمند سازمان</span>
+                    <p>ایجاد شناخت جامع از ساختار و شرایط عملیاتی سازمان.</p>
+                    <ul>
+                        <li>شناسایی ساختار سازمانی و واحدهای مختلف</li>
+                        <li>ثبت اطلاعات کارکنان، مهارت‌ها و مسئولیت‌ها</li>
+                        <li>شناسایی ماشین‌آلات و تجهیزات</li>
+                        <li>بررسی فرآیندها و زنجیره فعالیت‌ها</li>
+                        <li>شناسایی محدودیت‌های زمانی، مالی، انسانی و فنی</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M7 10h13m-13 12h13M7 34h13m6-24 13 12-13 12M39 22h5" />
+                            <circle cx="7" cy="10" r="3" />
+                            <circle cx="7" cy="22" r="3" />
+                            <circle cx="7" cy="34" r="3" />
+                        </svg>
+                        <span class="number">02</span>
+                    </div>
+                    <h3>مدیریت هوشمند منابع</h3>
+                    <span class="english" dir="rtl">مدیریت هوشمند منابع</span>
+                    <p>تحلیل و بهینه‌سازی نحوه استفاده از منابع سازمان.</p>
+                    <ul>
+                        <li>بررسی ظرفیت و میزان استفاده از تجهیزات</li>
+                        <li>تحلیل تخصیص نیروی انسانی</li>
+                        <li>شناسایی منابع کم‌استفاده</li>
+                        <li>بررسی مصرف انرژی</li>
+                        <li>پیشنهاد ترکیب مناسب منابع برای فعالیت‌ها</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="m24 3 18 10v21L24 45 6 34V13Z M24 10l12 7v14l-12 7-12-7V17Z" />
+                            <circle cx="24" cy="24" r="5" />
+                        </svg>
+                        <span class="number">03</span>
+                    </div>
+                    <h3>برنامه‌ریزی هوشمند تولید</h3>
+                    <span class="english" dir="rtl">برنامه‌ریزی تولید با هوش مصنوعی</span>
+                    <p>کمک به تنظیم برنامه تولید بر اساس سفارش‌ها و ظرفیت واقعی سازمان.</p>
+                    <ul>
+                        <li>اولویت‌بندی سفارش‌ها و پروژه‌ها</li>
+                        <li>برنامه‌ریزی بر اساس محدودیت منابع</li>
+                        <li>بازتخصیص تجهیزات و نیروی انسانی</li>
+                        <li>شناسایی گلوگاه‌های تولید</li>
+                        <li>بررسی زمان توقف و انتظار در فرآیندها</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M6 24h14m0 0 12-13h10m-22 13 12 13h10" />
+                            <circle cx="6" cy="24" r="4" />
+                            <circle cx="41" cy="11" r="4" />
+                            <circle cx="41" cy="37" r="4" />
+                        </svg>
+                        <span class="number">04</span>
+                    </div>
+                    <h3>مدیریت هوشمند اختلالات</h3>
+                    <span class="english" dir="rtl">مدیریت اختلالات</span>
+                    <p>تحلیل شرایط پیش‌بینی‌نشده و کمک به مدیریت پیامدهای آن‌ها.</p>
+                    <ul>
+                        <li>شناسایی و ثبت اختلالات عملیاتی</li>
+                        <li>تحلیل تأثیر قطعی برق و خرابی تجهیزات</li>
+                        <li>بررسی تأثیر کمبود نیروی انسانی</li>
+                        <li>طراحی سناریوهای جایگزین</li>
+                        <li>بازبرنامه‌ریزی عملیات بر اساس شرایط جدید</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 36l10-12 9 5 9-16 10-7M33 6h10v10" />
+                        </svg>
+                        <span class="number">05</span>
+                    </div>
+                    <h3>تحلیل و پیش‌بینی هوشمند</h3>
+                    <span class="english" dir="rtl">تحلیل و پیش‌بینی هوشمند</span>
+                    <p>استفاده از داده‌های عملیاتی و تاریخی برای شناسایی الگوها و تحلیل شرایط آینده.</p>
+                    <ul>
+                        <li>تحلیل روند مصرف انرژی</li>
+                        <li>پیش‌بینی نیاز به منابع</li>
+                        <li>شناسایی الگوهای تکرارشونده اختلالات</li>
+                        <li>بررسی احتمال ایجاد گلوگاه‌های عملیاتی</li>
+                        <li>تحلیل احتمال تأخیر در تکمیل سفارش‌ها</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="24" cy="14" r="8" />
+                            <path d="M8 42v-4a16 16 0 0 1 32 0v4" />
+                        </svg>
+                        <span class="number">06</span>
+                    </div>
+                    <h3>دستیار هوشمند مدیران</h3>
+                    <span class="english" dir="rtl">دستیار هوشمند مدیران</span>
+                    <p>ایجاد بستری برای تعامل مدیران با اطلاعات عملیاتی سازمان از طریق زبان طبیعی.</p>
+                    <ul>
+                        <li>پرسش و پاسخ بر اساس داده‌های سازمان</li>
+                        <li>دریافت گزارش‌های تحلیلی</li>
+                        <li>بررسی وضعیت عملکرد بخش‌های مختلف</li>
+                        <li>دریافت پیشنهادهای اجرایی</li>
+                        <li>بررسی سناریوهای احتمالی و تصمیم‌های جایگزین</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 38h38M10 32V21m10 11V12m10 20V17m10 15V6" />
+                        </svg>
+                        <span class="number">07</span>
+                    </div>
+                    <h3>ارزیابی عملکرد عملیاتی</h3>
+                    <span class="english" dir="rtl">ارزیابی هوشمند عملکرد</span>
+                    <p>اندازه‌گیری و تحلیل عملکرد بخش‌های مختلف سازمان.</p>
+                    <ul>
+                        <li>تعریف و پایش شاخص‌های کلیدی عملکرد (KPI)</li>
+                        <li>بررسی عملکرد خطوط تولید و شیفت‌ها</li>
+                        <li>مقایسه عملکرد واقعی با اهداف</li>
+                        <li>شناسایی نقاط ضعف و فرصت‌های بهبود</li>
+                        <li>تهیه گزارش‌های مدیریتی</li>
+                    </ul>
+                </article>
+                <article class="card capability">
+                    <div class="card-top">
+                        <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.7"
+                            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M5 24h12l9-13h16M17 24l9 13h16" />
+                            <circle cx="5" cy="24" r="3" />
+                            <circle cx="42" cy="11" r="3" />
+                            <circle cx="42" cy="37" r="3" />
+                        </svg>
+                        <span class="number">08</span>
+                    </div>
+                    <h3>شبیه‌سازی و پشتیبانی تصمیم‌گیری</h3>
+                    <span class="english" dir="rtl">پشتیبانی از تصمیم‌گیری و شبیه‌سازی</span>
+                    <p>بررسی پیامدهای تصمیم‌های مختلف پیش از اجرای آن‌ها.</p>
+                    <ul>
+                        <li>شبیه‌سازی سناریوهای مختلف تولید</li>
+                        <li>مقایسه هزینه و خروجی تصمیم‌ها</li>
+                        <li>بررسی تأثیر تغییر شیفت‌های کاری</li>
+                        <li>تحلیل تأثیر تغییر تعداد نیروی انسانی</li>
+                        <li>پیشنهاد سناریوهای جایگزین با توجه به محدودیت‌ها</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+        <div class="next-page" dir="rtl"><a class="primary" href="page2.html">مسیر اسقرار OPTIQ <span
+                    aria-hidden="true">←</span></a></div>
+    </main>
+    <dialog id="meeting" dir="rtl">
+        <form id="meeting-form">
+            <h2>درخواست جلسه معرفی</h2>
+            <label>نام شما<input name="name" required autocomplete="name">
+            </label>
+            <label>توضیحات<textarea name="message" rows="4" required>
 </textarea>
-</label>
-<p>درخواست در برنامه ایمیل شما آماده می‌شود. گیرنده را در برنامه ایمیل انتخاب کنید.</p>
-<div class="actions">
-<button class="primary" type="submit">آماده‌سازی ایمیل</button>
-<button class="secondary" type="button" data-close>بستن</button>
-</div>
-</form>
-</dialog>
-<footer>
-<a class="wordmark" href="#home" dir="ltr">OPTIQ</a>
-<a href="#home">بازگشت به بالا ↑</a>
-</footer>
+            </label>
+            <p>درخواست در برنامه ایمیل شما آماده می‌شود. گیرنده را در برنامه ایمیل انتخاب کنید.</p>
+            <div class="actions">
+                <button class="primary" type="submit">آماده‌سازی ایمیل</button>
+                <button class="secondary" type="button" data-close>بستن</button>
+            </div>
+        </form>
+    </dialog>
+    <footer>
+        <a class="wordmark" href="#home" dir="ltr" aria-label="بازگشت به بالای OPTIQ"><img src="images/optiq_team.png"
+                alt="" width="207" height="48"></a>
+        <a href="#home">بازگشت به بالا ↑</a>
+    </footer>
 </body>
+
 </html>

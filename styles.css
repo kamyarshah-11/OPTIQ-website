@@ -103,3 +103,55 @@ dialog p{margin-top:12px;font-size:13px}
 }
 @keyframes network-drift{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
 .statement strong{color:var(--orange)}
+
+/* Brand and diagram refinements */
+.wordmark{display:inline-flex;align-items:center;line-height:1}
+.wordmark img{display:block;width:132px;height:auto}
+.q-mark{display:block;width:min(78%,390px);height:auto;filter:drop-shadow(0 0 34px rgba(42,135,150,.25));animation:mark-enter .8s both}
+@keyframes mark-enter{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.product{margin-bottom:20px}
+.hero:before{display:none}
+.node,.flow-output small,.english{font-family:var(--font)}
+.node{font-size:clamp(11px,1vw,15px);line-height:1.6}
+.flow-output small{font-size:12px;line-height:1.7}
+.flow .core{font-size:clamp(24px,3vw,48px)}
+.reading{max-width:none;width:100%;margin-top:30px}
+.next-page{display:flex;justify-content:center;padding:35px 22px 55px;border-top:1px solid var(--line)}
+@media(prefers-reduced-motion:no-preference){
+ .flow.visible .node{animation:node-in .5s both;animation-delay:calc(var(--i,0)*90ms)}
+ .flow.visible .flow-output i{animation:bar-in .7s both;transform-origin:right;animation-delay:.45s}
+ .flow.visible .core{animation:core-glow 2.8s ease-in-out infinite}
+}
+@keyframes node-in{from{opacity:0;transform:translateX(10px)}to{opacity:1;transform:none}}
+@keyframes bar-in{from{opacity:0;transform:scaleX(.3)}to{opacity:1;transform:scaleX(1)}}
+@keyframes core-glow{50%{box-shadow:0 0 34px rgba(42,135,150,.45)}}
+@media(max-width:700px){.wordmark img{width:100px}.q-mark{width:min(65%,240px)}.flow{grid-template-columns:1fr .55fr .65fr}.node{font-size:10px;padding:4px}.node svg{width:15px;height:15px}}
+
+/* Uploaded OPTIQ branding */
+.wordmark img{width:clamp(115px,14vw,185px);height:auto;mix-blend-mode:screen}
+.hero-art .q-mark{width:min(100%,520px);height:auto;mix-blend-mode:screen;filter:drop-shadow(0 0 25px rgba(42,135,150,.22))}
+@media(prefers-reduced-motion:no-preference){
+ .hero-art .q-mark{animation:mark-enter .8s both,brand-float 7s 1s ease-in-out infinite}
+ .detail-page .hero-emblem img{animation:brand-float 7s ease-in-out infinite}
+ .detail-page .stage-icon,.detail-page .value-icon{transition:transform .35s ease}
+ .detail-page .stage:hover .stage-icon,.detail-page .value-card:hover .value-icon{transform:translateY(-3px) rotate(-5deg)}
+}
+@keyframes brand-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.scroll-progress{position:fixed;top:0;right:0;width:100%;height:3px;z-index:10;pointer-events:none;background:linear-gradient(90deg,var(--teal),var(--orange));transform:scaleX(0);transform-origin:right}
+@media(prefers-reduced-motion:reduce){.scroll-progress{display:none}}
+/* Individual connections from each input to the core */
+.connected-flow{position:relative;column-gap:clamp(28px,4vw,70px)}
+.connected-flow .flow-input,.connected-flow .core,.connected-flow .flow-output{position:relative;z-index:2}
+.connected-flow .core:before,.connected-flow .core:after{display:none}
+.flow-connections{position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none;z-index:1}
+@media(max-width:700px){
+ .connected-flow{column-gap:18px;grid-template-columns:minmax(0,1.3fr) minmax(36px,.55fr) minmax(0,.65fr)}
+ .connected-flow .core{font-size:clamp(18px,5vw,28px)}
+ .connected-flow .flow-output small{font-size:9px}
+}
+@media(prefers-reduced-motion:reduce){.flow-particle{display:none}}
+
+.core-logo{display:block;width:100%;height:auto;mix-blend-mode:screen;pointer-events:none}
+/* Keep the logo inside the core at every breakpoint. */
+.connected-flow .core{width:100%;min-width:0;min-height:0;overflow:hidden}
+.connected-flow .core-logo{position:absolute;inset:12%;width:76%;height:76%;max-width:100%;max-height:100%;object-fit:contain;display:block}
